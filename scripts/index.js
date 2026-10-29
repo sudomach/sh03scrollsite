@@ -72,6 +72,21 @@ function recommendedList() {
         .join("");
 }
 let selectedShoeType = "";
+let selectedShoeCategory = "";
+const shoeCategories = {
+    casual: {
+        label: "Casual Rack",
+        types: ["Casual sneakers", "Casual sandals"],
+    },
+    sports: {
+        label: "Sports Rack",
+        types: ["Running shoes", "Basketball shoes", "Gym shoes", "Hiking boots"],
+    },
+    official: {
+        label: "Official Rack",
+        types: ["Loafers", "Dress shoes"],
+    },
+};
 document.querySelector(".choiceUl").innerHTML = recommendedList();
 
 const productGrid = document.querySelector("#productGrid");
@@ -109,7 +124,17 @@ function shuffleProducts(products) {
 
 function renderProducts() {
     const matchingProducts = catalogProducts.filter(
-        (product) => !selectedShoeType || product.type === selectedShoeType,
+        (product) => {
+            if (selectedShoeType) {
+                return product.type === selectedShoeType;
+            }
+            if (selectedShoeCategory) {
+                return shoeCategories[selectedShoeCategory].types.includes(
+                    product.type,
+                );
+            }
+            return true;
+        },
     );
     let remainingProducts = matchingProducts.filter(
         (product) => !previouslyShownProducts.has(product.id),
@@ -125,7 +150,10 @@ function renderProducts() {
     visibleProducts.forEach((product) =>
         previouslyShownProducts.add(product.id),
     );
-    catalogTitle.textContent = selectedShoeType || "Find your pair";
+    catalogTitle.textContent =
+        selectedShoeType ||
+        shoeCategories[selectedShoeCategory]?.label ||
+        "Find your pair";
 
     productGrid.innerHTML = visibleProducts
     .map((product) => {
@@ -136,10 +164,8 @@ function renderProducts() {
                 <div class="product-image-frame">
                     <a
                         class="product-image-link"
-                        href="${product.image}"
-                        target="_blank"
-                        rel="noopener"
-                        aria-label="View ${productName} image"
+                        href="product.html?id=${encodeURIComponent(product.id)}"
+                        aria-label="View details for ${productName}"
                     >
                         <img src="${product.image}" alt="${productName}" loading="lazy" />
                     </a>
@@ -157,7 +183,12 @@ function renderProducts() {
                 </div>
                 <div class="product-card-details">
                     <p class="product-brand">${getProductBrand(product)}</p>
-                    <h3 class="product-name">${getProductVariant(product)}</h3>
+                    <a
+                        class="product-detail-card-link"
+                        href="product.html?id=${encodeURIComponent(product.id)}"
+                    >
+                        <h3 class="product-name">${getProductVariant(product)}</h3>
+                    </a>
                 </div>
             </article>
         `;
@@ -186,6 +217,13 @@ productGrid.addEventListener("click", (event) => {
 
     const button = event.target.closest(".wishlist-toggle");
     if (!button) {
+        const card = event.target.closest(".product-card");
+        if (card && !event.target.closest("a")) {
+            const detailLink = card.querySelector(".product-detail-card-link");
+            if (detailLink) {
+                window.location.href = detailLink.href;
+            }
+        }
         return;
     }
 
@@ -226,7 +264,11 @@ document.querySelector(".preference-list").addEventListener("click", (event) => 
 
     event.preventDefault();
     selectedShoeType = styleLink.dataset.shoeType;
+    selectedShoeCategory = "";
     previouslyShownProducts = new Set();
+    document
+        .querySelectorAll(".category-links [data-shoe-category]")
+        .forEach((link) => link.removeAttribute("aria-current"));
     document
         .querySelectorAll(".preference-list [data-shoe-type]")
         .forEach((link) => {
@@ -240,4 +282,39 @@ document.querySelector(".preference-list").addEventListener("click", (event) => 
         behavior: "smooth",
         block: "start",
     });
+});
+
+document.querySelector(".category-links").addEventListener("click", (event) => {
+    const categoryLink = event.target.closest("[data-shoe-category]");
+    if (!categoryLink) {
+        return;
+    }
+
+    event.preventDefault();
+    selectedShoeCategory = categoryLink.dataset.shoeCategory;
+    selectedShoeType = "";
+    previouslyShownProducts = new Set();
+
+    document
+        .querySelectorAll(".category-links [data-shoe-category]")
+        .forEach((link) => {
+            if (link === categoryLink) {
+                link.setAttribute("aria-current", "page");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+    document
+        .querySelectorAll(".preference-list [data-shoe-type]")
+        .forEach((link) => link.setAttribute("aria-current", "false"));
+
+    renderProducts();
+    document.querySelector("#browse-home-shoes").scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+    });
+    window.history.replaceState(null, "", "#browse-home-shoes");
+    bootstrap.Collapse.getOrCreateInstance(
+        document.querySelector("#main-nav"),
+    ).hide();
 });
