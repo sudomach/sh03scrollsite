@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="styles/pages/index/index.css" />
+    <title>Saved shoes | Shoebaru</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shoebaru-main-header">
+        <a class="site-brand" href="index.html" aria-label="Shoebaru home">
+          <img
+            src="images/shoebaru logo.png"
+            alt="shoebaru logo"
+            class="img-fluid"
+          />
+        </a>
+        <form
+          class="shoebaru-header-middle-section"
+          role="search"
+          onsubmit="return false;"
+        >
+          <input
+            class="search-bar"
+            type="search"
+            placeholder="Search shoes, brands, styles"
+            aria-label="Search shoes, brands, and styles"
+          />
+          <button class="search-button" type="submit" aria-label="Search">
+            <img class="search-icon" src="images/icons/search-icon.png" alt="" />
+          </button>
+        </form>
+        <div class="shoebaru-header-end-section">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Switch to dark mode"
+          >
+            <i class="bi bi-moon-stars" aria-hidden="true"></i>
+            <span>Dark mode</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="shoebaru-sub-header">
+      <nav class="sub-header-nav">
+        <div class="sub-header-links">
+          <a href="index.html" class="sub-header-link">Home</a>
+          <a href="index.html#browse-home-shoes" class="sub-header-link">
+            Explore shoes
+          </a>
+          <a href="wishlist.html" class="sub-header-link" aria-current="page">
+            Saved shoes
+          </a>
+        </div>
+      </nav>
+    </div>
+    <main>
+      <section class="main-section catalog-section wishlist-section">
+        <div class="browse-home-shoes container-fluid px-3 px-lg-5">
+          <div class="catalog-heading">
+            <div>
+              <p class="tailored-eyebrow">YOUR COLLECTION</p>
+              <h1>Saved shoes</h1>
+            </div>
+            <p id="wishlistCount" aria-live="polite"></p>
+          </div>
+          <p id="wishlistStatus" class="wishlist-status" role="status"></p>
+          <div class="product-grid" id="wishlistGrid"></div>
+          <div class="wishlist-empty" id="wishlistEmpty" hidden>
+            <div class="wishlist-empty-icon" aria-hidden="true">
+              <i class="bi bi-bookmark-heart"></i>
+            </div>
+            <h2>No saved shoes yet</h2>
+            <p>
+              Bookmark shoes you love while browsing, and they’ll be waiting
+              here for you.
+            </p>
+            <a class="btn btn-primary" href="index.html#browse-home-shoes">
+              Explore the collection
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="data/products.js"></script>
+    <script src="scripts/catalog.js"></script>
+    <script src="scripts/wishlist.js"></script>
+  </body>
+</html>

@@ -41,113 +41,95 @@ try {
 });
 
 function recommendedList() {
-const choiceList = [
-    "Recommended for you",
-    "Running shoes",
-    "Basketball shoes",
-    "Gym shoes",
-    "Loafers",
-    "Dress shoes",
-    "Hiking boots",
-    "knee-high boots",
-    "Casual sandals",
-    "High heels",
-    "Women's loafers",
-    "Football boots",
-    "Kid's sneakers",
-];
-choiceHtml = "";
-choiceList.forEach((choice) => {
-    choiceHtml += `<li>
-            <a href="#" class="link-secondary link-underline-opacity-0" style="font-size:12px"
-                ><span>${choice}</span>
-                <i class="ms-3 bi bi-chevron-right "></i
-            ></a>
+    const styleTypes = [
+        "Running shoes",
+        "Basketball shoes",
+        "Gym shoes",
+        "Loafers",
+        "Dress shoes",
+        "Hiking boots",
+        "Casual sandals",
+        "Casual sneakers",
+    ].filter((type) =>
+        catalogProducts.some((product) => product.type === type),
+    );
+    const choices = ["Recommended for you", ...styleTypes];
+    return choices
+        .map((choice) => {
+            const type = choice === "Recommended for you" ? "" : choice;
+            return `<li>
+                <a
+                    href="#browse-home-shoes"
+                    class="link-secondary link-underline-opacity-0"
+                    data-shoe-type="${type}"
+                    aria-current="${selectedShoeType === type ? "true" : "false"}"
+                >
+                    <span>${choice}</span>
+                    <i class="ms-3 bi bi-chevron-right"></i>
+                </a>
             </li>`;
-});
-return choiceHtml;
+        })
+        .join("");
 }
+let selectedShoeType = "";
 document.querySelector(".choiceUl").innerHTML = recommendedList();
 
-const catalogProducts = [
-    {
-        id: "adidas-variant-001",
-        brand: "Adidas",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Adidas/Adidas_Variant_001.jpg",
-    },
-    {
-        id: "alexander-mcqueen-variant-001",
-        brand: "Alexander McQueen",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Alexander_McQueen/Alexander_McQueen_Variant_001.jpg",
-    },
-    {
-        id: "converse-variant-001",
-        brand: "Converse",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Converse/Converse_Variant_001.jpg",
-    },
-    {
-        id: "crocs-variant-001",
-        brand: "Crocs",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Crocs/Crocs_Variant_001.jpg",
-    },
-    {
-        id: "dior-variant-001",
-        brand: "Dior",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Dior/Dior_Variant_001.jpg",
-    },
-    {
-        id: "dr-martens-variant-001",
-        brand: "Dr. Martens",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Dr_Martens/Dr_Martens_Variant_001.jpg",
-    },
-    {
-        id: "ferragamo-variant-001",
-        brand: "Ferragamo",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Ferragamo/Ferragamo_Variant_001.jpg",
-    },
-    {
-        id: "gucci-variant-001",
-        brand: "Gucci",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Gucci/Gucci_Variant_001.jpg",
-    },
-    {
-        id: "jordan-variant-001",
-        brand: "Jordan",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Jordan/Jordan_Variant_001.jpg",
-    },
-    {
-        id: "lacoste-variant-001",
-        brand: "Lacoste",
-        name: "Variant 001",
-        image: "images/products/organized_shoes_by_brand/renamed_shoes/Lacoste/Lacoste_Variant_001.jpg",
-    },
-];
-
 const productGrid = document.querySelector("#productGrid");
+const catalogTitle = document.querySelector("#catalogTitle");
 let savedProducts = new Set();
 try {
     const storedWishlist = JSON.parse(
         localStorage.getItem("shoebaru-wishlist") || "[]",
     );
     if (Array.isArray(storedWishlist)) {
-        savedProducts = new Set(storedWishlist);
+        savedProducts = normalizeWishlistIds(storedWishlist);
+        localStorage.setItem(
+            "shoebaru-wishlist",
+            JSON.stringify([...savedProducts]),
+        );
     }
 } catch {
     savedProducts = new Set();
 }
 
-productGrid.innerHTML = catalogProducts
+const productsPerView = 30;
+let previouslyShownProducts = new Set();
+
+function shuffleProducts(products) {
+    const shuffledProducts = [...products];
+    for (let index = shuffledProducts.length - 1; index > 0; index -= 1) {
+        const randomIndex = Math.floor(Math.random() * (index + 1));
+        [shuffledProducts[index], shuffledProducts[randomIndex]] = [
+            shuffledProducts[randomIndex],
+            shuffledProducts[index],
+        ];
+    }
+    return shuffledProducts;
+}
+
+function renderProducts() {
+    const matchingProducts = catalogProducts.filter(
+        (product) => !selectedShoeType || product.type === selectedShoeType,
+    );
+    let remainingProducts = matchingProducts.filter(
+        (product) => !previouslyShownProducts.has(product.id),
+    );
+    if (remainingProducts.length === 0) {
+        previouslyShownProducts = new Set();
+        remainingProducts = matchingProducts;
+    }
+    const visibleProducts = shuffleProducts(remainingProducts).slice(
+        0,
+        productsPerView,
+    );
+    visibleProducts.forEach((product) =>
+        previouslyShownProducts.add(product.id),
+    );
+    catalogTitle.textContent = selectedShoeType || "Find your pair";
+
+    productGrid.innerHTML = visibleProducts
     .map((product) => {
-        const productName = `${product.brand} ${product.name}`;
+        const productName = product.name;
         const isSaved = savedProducts.has(product.id);
         return `
             <article class="product-card">
@@ -174,15 +156,34 @@ productGrid.innerHTML = catalogProducts
                     </button>
                 </div>
                 <div class="product-card-details">
-                    <p class="product-brand">${product.brand}</p>
-                    <h3 class="product-name">${product.name}</h3>
+                    <p class="product-brand">${getProductBrand(product)}</p>
+                    <h3 class="product-name">${getProductVariant(product)}</h3>
                 </div>
             </article>
         `;
     })
-    .join("");
+    .join("") + `
+        <div class="catalog-refresh-card">
+            <button class="catalog-refresh-button" type="button">
+                <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
+                <span>Show 30 more shoes</span>
+            </button>
+        </div>
+    `;
+}
+
+renderProducts();
 
 productGrid.addEventListener("click", (event) => {
+    if (event.target.closest(".catalog-refresh-button")) {
+        renderProducts();
+        document.querySelector("#browse-home-shoes").scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+        });
+        return;
+    }
+
     const button = event.target.closest(".wishlist-toggle");
     if (!button) {
         return;
@@ -215,4 +216,28 @@ productGrid.addEventListener("click", (event) => {
     } catch {
         // The wishlist remains interactive for this page view if storage is unavailable.
     }
+});
+
+document.querySelector(".preference-list").addEventListener("click", (event) => {
+    const styleLink = event.target.closest("[data-shoe-type]");
+    if (!styleLink) {
+        return;
+    }
+
+    event.preventDefault();
+    selectedShoeType = styleLink.dataset.shoeType;
+    previouslyShownProducts = new Set();
+    document
+        .querySelectorAll(".preference-list [data-shoe-type]")
+        .forEach((link) => {
+            link.setAttribute(
+                "aria-current",
+                String(link.dataset.shoeType === selectedShoeType),
+            );
+        });
+    renderProducts();
+    document.querySelector("#browse-home-shoes").scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+    });
 });
