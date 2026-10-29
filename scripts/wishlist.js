@@ -72,10 +72,8 @@ function renderWishlist() {
                     <div class="product-image-frame">
                         <a
                             class="product-image-link"
-                            href="${product.image}"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="View ${productName} image"
+                            href="product.html?id=${encodeURIComponent(product.id)}"
+                            aria-label="View details for ${productName}"
                         >
                             <img src="${product.image}" alt="${productName}" loading="lazy" />
                         </a>
@@ -92,7 +90,12 @@ function renderWishlist() {
                     </div>
                     <div class="product-card-details">
                         <p class="product-brand">${getProductBrand(product)}</p>
-                        <h2 class="product-name">${getProductVariant(product)}</h2>
+                        <a
+                            class="product-detail-card-link"
+                            href="product.html?id=${encodeURIComponent(product.id)}"
+                        >
+                            <h2 class="product-name">${getProductVariant(product)}</h2>
+                        </a>
                     </div>
                 </article>
             `;
@@ -110,6 +113,13 @@ renderWishlist();
 wishlistGrid.addEventListener("click", (event) => {
     const button = event.target.closest(".wishlist-toggle");
     if (!button) {
+        const card = event.target.closest(".product-card");
+        if (card && !event.target.closest("a")) {
+            const detailLink = card.querySelector(".product-detail-card-link");
+            if (detailLink) {
+                window.location.href = detailLink.href;
+            }
+        }
         return;
     }
 

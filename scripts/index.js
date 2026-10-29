@@ -73,6 +73,9 @@ function recommendedList() {
 }
 let selectedShoeType = "";
 let selectedShoeCategory = "";
+let activeSearchTerm = new URLSearchParams(window.location.search)
+    .get("search")
+    ?.trim() || "";
 const shoeCategories = {
     casual: {
         label: "Casual Rack",
@@ -122,9 +125,31 @@ function shuffleProducts(products) {
     return shuffledProducts;
 }
 
+function normalizeSearchText(text) {
+    return text.toLocaleLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function matchesSearch(product, searchTerm) {
+    const searchableTerms = [
+        product.name,
+        product.type,
+        ...(Array.isArray(product.keywords) ? product.keywords : []),
+    ].map(normalizeSearchText);
+    const searchWords = normalizeSearchText(searchTerm)
+        .split(/\s+/)
+        .filter(Boolean);
+
+    return searchWords.every((word) =>
+        searchableTerms.some((term) => term.includes(word)),
+    );
+}
+
 function renderProducts() {
     const matchingProducts = catalogProducts.filter(
         (product) => {
+            if (activeSearchTerm) {
+                return matchesSearch(product, activeSearchTerm);
+            }
             if (selectedShoeType) {
                 return product.type === selectedShoeType;
             }
@@ -147,15 +172,32 @@ function renderProducts() {
         0,
         productsPerView,
     );
+    const totalMatchingProducts = matchingProducts.length;
     visibleProducts.forEach((product) =>
-        previouslyShownProducts.add(product.id),
+    previouslyShownProducts.add(product.id),
     );
-    catalogTitle.textContent =
-        selectedShoeType ||
-        shoeCategories[selectedShoeCategory]?.label ||
-        "Find your pair";
+    catalogTitle.textContent = activeSearchTerm
+    ? `Search results for "${activeSearchTerm}"`
+    : selectedShoeType ||
+      shoeCategories[selectedShoeCategory]?.label ||
+      "Find your pair";
+    const catalogSummary = document.querySelector("#catalogSummary");
+    const clearSearchButton = document.querySelector("#clearSearch");
+    if (activeSearchTerm) {
+    const shownCount = previouslyShownProducts.size;
+    catalogSummary.textContent =
+        totalMatchingProducts === 0
+            ? `No shoes found for "${activeSearchTerm}". Try another brand, style, or keyword.`
+            : `Showing ${shownCount} of ${totalMatchingProducts} matching shoes.`;
+    clearSearchButton.hidden = false;
+    searchInput.value = activeSearchTerm;
+    } else {
+    catalogSummary.textContent = "Distinctive shoes, selected across the brands you love.";
+    clearSearchButton.hidden = true;
+    }
 
-    productGrid.innerHTML = visibleProducts
+    productGrid.innerHTML = (visibleProducts.length
+    ? visibleProducts
     .map((product) => {
         const productName = product.name;
         const isSaved = savedProducts.has(product.id);
@@ -193,17 +235,28 @@ function renderProducts() {
             </article>
         `;
     })
-    .join("") + `
+    .join("")
+        : `
+            <p class="catalog-no-results" role="status">
+                No shoes match this selection. Try another search or category.
+            </p>
+        `) + (visibleProducts.length < totalMatchingProducts
+        ? `
         <div class="catalog-refresh-card">
             <button class="catalog-refresh-button" type="button">
                 <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
-                <span>Show 30 more shoes</span>
+                <span>${activeSearchTerm ? "Show more results" : "Show 30 more shoes"}</span>
             </button>
         </div>
-    `;
+        `
+        : "");
 }
 
 renderProducts();
+
+document.querySelector("#clearSearch").addEventListener("click", () => {
+    window.location.href = "index.html#browse-home-shoes";
+});
 
 productGrid.addEventListener("click", (event) => {
     if (event.target.closest(".catalog-refresh-button")) {
@@ -263,6 +316,9 @@ document.querySelector(".preference-list").addEventListener("click", (event) => 
     }
 
     event.preventDefault();
+    activeSearchTerm = "";
+    searchInput.value = "";
+    window.history.replaceState(null, "", "#browse-home-shoes");
     selectedShoeType = styleLink.dataset.shoeType;
     selectedShoeCategory = "";
     previouslyShownProducts = new Set();
@@ -291,6 +347,9 @@ document.querySelector(".category-links").addEventListener("click", (event) => {
     }
 
     event.preventDefault();
+    activeSearchTerm = "";
+    searchInput.value = "";
+    window.history.replaceState(null, "", "#browse-home-shoes");
     selectedShoeCategory = categoryLink.dataset.shoeCategory;
     selectedShoeType = "";
     previouslyShownProducts = new Set();
