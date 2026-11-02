@@ -36,6 +36,10 @@ body {
   color: var(--app-text);
 }
 
+.more-info {
+  scroll-margin-top: calc(var(--site-header-height) + 60px);
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -145,10 +149,7 @@ body {
   width: 40px;
   padding: 0;
   font-size: 1.05rem;
-}
-
-.account-toggle::after {
-  display: none;
+  text-decoration: none;
 }
 
 .theme-toggle {

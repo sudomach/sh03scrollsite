@@ -26,17 +26,27 @@
             class="img-fluid"
           />
         </a>
-        <form
-          class="shoebaru-header-middle-section"
-          role="search"
-        >
+        <form class="shoebaru-header-middle-section" role="search">
           <input
             class="search-bar"
             type="search"
             placeholder="Search shoes, brands, styles"
             aria-label="Search shoes, brands, and styles"
+            list="shoe-search-terms"
             autocomplete="off"
           />
+          <datalist id="shoe-search-terms">
+            <option value="Open-toe sandals"></option>
+            <option value="Sports shoes"></option>
+            <option value="Official shoes"></option>
+            <option value="Casual sneakers"></option>
+            <option value="Running shoes"></option>
+            <option value="Basketball shoes"></option>
+            <option value="Gym shoes"></option>
+            <option value="Hiking boots"></option>
+            <option value="Dress shoes"></option>
+            <option value="Loafers"></option>
+          </datalist>
           <button class="search-button" type="submit" aria-label="Search">
             <img
               class="search-icon"
@@ -46,38 +56,14 @@
           </button>
         </form>
         <div class="shoebaru-header-end-section">
-          <div class="dropdown">
-            <button
-              class="account-toggle dropdown-toggle"
-              type="button"
-              id="book-dropdown"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-              aria-label="Contact options"
-            >
-              <i class="bi bi-person"></i>
-            </button>
-            <ul
-              class="dropdown-menu dropdown-menu-end"
-              aria-labelledby="book-dropdown"
-            >
-              <li>
-                <a href="#" class="dropdown-item"
-                  >Phone <i class="bi bi-phone"></i>
-                </a>
-              </li>
-              <li>
-                <a href="#" class="dropdown-item"
-                  >Email <i class="bi bi-envelope-fill"></i
-                ></a>
-              </li>
-              <li>
-                <a href="#" class="dropdown-item"
-                  >whatsapp <i class="bi bi-whatsapp"></i
-                ></a>
-              </li>
-            </ul>
-          </div>
+          <a
+            class="account-toggle"
+            href="#more-info"
+            aria-label="Contact Shoebaru"
+            title="Contact Shoebaru"
+          >
+            <i class="bi bi-person" aria-hidden="true"></i>
+          </a>
           <button
             class="theme-toggle"
             id="themeToggle"
@@ -400,7 +386,12 @@
             <p id="catalogSummary" aria-live="polite">
               Distinctive shoes, selected across the brands you love.
             </p>
-            <button class="catalog-clear-search" id="clearSearch" type="button" hidden>
+            <button
+              class="catalog-clear-search"
+              id="clearSearch"
+              type="button"
+              hidden
+            >
               Clear search
             </button>
           </div>
@@ -408,31 +399,109 @@
         <div class="product-grid" id="productGrid"></div>
       </div>
     </section>
-    <section class="bg-light">
+    <footer class="more-info py-5" id="more-info">
       <div class="container">
-        <div class="text-center">
-          <h2>Stay in The Loop</h2>
-          <p class="lead">Get the latest updates as they happen...</p>
+        <div class="text-center mb-4">
+          <h2>Contact Shoebaru</h2>
+          <p class="lead mb-2">
+            Nairobi-based shoe finds. Questions about a pair? Get in touch.
+          </p>
+          <p class="text-muted">
+            Demo prices are estimates converted at KSh 130 per USD and rounded
+            to the nearest KSh 100. Contact details below are samples.
+          </p>
         </div>
-        <div class="row justify-content-center">
-          <div class="col-md-8 text-center">
-            <p class="text-muted my-4">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Error
-              reprehenderit dolorem ipsam eligendi voluptatibus laboriosam eius
-              quibusdam, earum, ratione tempora deserunt aliquam eveniet,
-              aspernatur autem!
-            </p>
-            <button
-              class="btn btn-primary"
-              data-bs-toggle="modal"
-              data-bs-target="#reg-modal"
-            >
-              Register for Updates
-            </button>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5 card-title">
+                  <i class="bi bi-telephone me-2" aria-hidden="true"></i>Call or
+                  WhatsApp
+                </h3>
+                <p class="card-text mb-2">
+                  <a href="tel:+254700123456">+254 700 123 456</a>
+                </p>
+                <a
+                  href="https://wa.me/254700123456"
+                  data-whatsapp-number="254700123456"
+                >
+                  <i class="bi bi-whatsapp me-1" aria-hidden="true"></i>
+                  Message us on WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5 card-title">
+                  <i class="bi bi-envelope me-2" aria-hidden="true"></i>Email
+                </h3>
+                <p class="card-text">
+                  <a href="mailto:habari@shoebaru.example"
+                    >habari@shoebaru.example</a>
+                </p>
+                <p class="text-muted mb-0">We aim to reply within one day.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5 card-title">
+                  <i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Visit us
+                </h3>
+                <address class="card-text mb-2">
+                  Shop 12, Sarit Centre<br />
+                  Westlands, Nairobi, Kenya
+                </address>
+                <p class="text-muted mb-0">Mon–Sat, 9:00 AM–6:00 PM EAT</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5 card-title">
+                  <i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Follow
+                  us
+                </h3>
+                <ul class="list-unstyled mb-0">
+                  <li>
+                    <a
+                      href="https://www.instagram.com/shoebaru.ke/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Instagram: @shoebaru.ke</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.tiktok.com/@shoebaru.ke"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >TikTok: @shoebaru.ke</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.facebook.com/shoebaru.ke"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Facebook: Shoebaru Kenya</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
+        <p class="text-center text-muted mt-4 mb-0">
+          © 2026 Shoebaru · Nairobi, Kenya
+        </p>
       </div>
-    </section>
+    </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"

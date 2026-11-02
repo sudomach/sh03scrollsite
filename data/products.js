@@ -1,3 +1,4 @@
+// priceCents values are estimated Kenyan shillings expressed in cents.
 const catalogProducts = [
   {
     "id": "7de74046-d3a7-495c-a419-40ef66b2b163",
@@ -8,7 +9,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 788
     },
-    "priceCents": 21400,
+    "priceCents": 2780000,
     "keywords": [
       "adidas",
       "shoes",
@@ -29,7 +30,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 227
     },
-    "priceCents": 8500,
+    "priceCents": 1110000,
     "keywords": [
       "adidas",
       "shoes",
@@ -50,7 +51,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 499
     },
-    "priceCents": 13900,
+    "priceCents": 1810000,
     "keywords": [
       "adidas",
       "shoes",
@@ -71,7 +72,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 901
     },
-    "priceCents": 24000,
+    "priceCents": 3120000,
     "keywords": [
       "adidas",
       "shoes",
@@ -92,7 +93,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1030
     },
-    "priceCents": 21400,
+    "priceCents": 2780000,
     "keywords": [
       "adidas",
       "shoes",
@@ -113,7 +114,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1100
     },
-    "priceCents": 23300,
+    "priceCents": 3030000,
     "keywords": [
       "adidas",
       "shoes",
@@ -134,7 +135,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 359
     },
-    "priceCents": 10700,
+    "priceCents": 1390000,
     "keywords": [
       "adidas",
       "shoes",
@@ -155,7 +156,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1112
     },
-    "priceCents": 15600,
+    "priceCents": 2030000,
     "keywords": [
       "adidas",
       "shoes",
@@ -176,7 +177,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 848
     },
-    "priceCents": 20800,
+    "priceCents": 2700000,
     "keywords": [
       "adidas",
       "shoes",
@@ -197,7 +198,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1091
     },
-    "priceCents": 20800,
+    "priceCents": 2700000,
     "keywords": [
       "adidas",
       "shoes",
@@ -218,7 +219,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 997
     },
-    "priceCents": 14800,
+    "priceCents": 1920000,
     "keywords": [
       "adidas",
       "shoes",
@@ -239,7 +240,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 378
     },
-    "priceCents": 5600,
+    "priceCents": 730000,
     "keywords": [
       "adidas",
       "shoes",
@@ -260,7 +261,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 619
     },
-    "priceCents": 16600,
+    "priceCents": 2160000,
     "keywords": [
       "adidas",
       "shoes",
@@ -281,7 +282,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 986
     },
-    "priceCents": 21900,
+    "priceCents": 2850000,
     "keywords": [
       "adidas",
       "shoes",
@@ -302,7 +303,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 159
     },
-    "priceCents": 9300,
+    "priceCents": 1210000,
     "keywords": [
       "adidas",
       "shoes",
@@ -323,7 +324,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 55
     },
-    "priceCents": 5700,
+    "priceCents": 740000,
     "keywords": [
       "adidas",
       "shoes",
@@ -344,7 +345,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 536
     },
-    "priceCents": 12800,
+    "priceCents": 1660000,
     "keywords": [
       "adidas",
       "shoes",
@@ -365,7 +366,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 106
     },
-    "priceCents": 14900,
+    "priceCents": 1940000,
     "keywords": [
       "adidas",
       "shoes",
@@ -386,7 +387,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 626
     },
-    "priceCents": 15900,
+    "priceCents": 2070000,
     "keywords": [
       "adidas",
       "shoes",
@@ -407,7 +408,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 243
     },
-    "priceCents": 22400,
+    "priceCents": 2910000,
     "keywords": [
       "adidas",
       "shoes",
@@ -428,7 +429,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 1185
     },
-    "priceCents": 5800,
+    "priceCents": 750000,
     "keywords": [
       "adidas",
       "shoes",
@@ -449,7 +450,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 579
     },
-    "priceCents": 20400,
+    "priceCents": 2650000,
     "keywords": [
       "adidas",
       "shoes",
@@ -470,7 +471,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 269
     },
-    "priceCents": 19300,
+    "priceCents": 2510000,
     "keywords": [
       "adidas",
       "shoes",
@@ -491,7 +492,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 198
     },
-    "priceCents": 4900,
+    "priceCents": 640000,
     "keywords": [
       "adidas",
       "shoes",
@@ -512,7 +513,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 459
     },
-    "priceCents": 28800,
+    "priceCents": 3740000,
     "keywords": [
       "alexander",
       "mcqueen",
@@ -534,7 +535,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 346
     },
-    "priceCents": 59300,
+    "priceCents": 7710000,
     "keywords": [
       "alexander",
       "mcqueen",
@@ -556,7 +557,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 344
     },
-    "priceCents": 16200,
+    "priceCents": 2110000,
     "keywords": [
       "converse",
       "shoes",
@@ -577,7 +578,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 122
     },
-    "priceCents": 14300,
+    "priceCents": 1860000,
     "keywords": [
       "crocs",
       "shoes",
@@ -598,7 +599,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 794
     },
-    "priceCents": 8000,
+    "priceCents": 1040000,
     "keywords": [
       "crocs",
       "shoes",
@@ -619,7 +620,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 921
     },
-    "priceCents": 8200,
+    "priceCents": 1070000,
     "keywords": [
       "crocs",
       "shoes",
@@ -640,7 +641,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 904
     },
-    "priceCents": 9000,
+    "priceCents": 1170000,
     "keywords": [
       "crocs",
       "shoes",
@@ -661,7 +662,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 948
     },
-    "priceCents": 8400,
+    "priceCents": 1090000,
     "keywords": [
       "crocs",
       "shoes",
@@ -682,7 +683,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 850
     },
-    "priceCents": 15600,
+    "priceCents": 2030000,
     "keywords": [
       "crocs",
       "shoes",
@@ -703,7 +704,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 202
     },
-    "priceCents": 5700,
+    "priceCents": 740000,
     "keywords": [
       "crocs",
       "shoes",
@@ -724,7 +725,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 56
     },
-    "priceCents": 66000,
+    "priceCents": 8580000,
     "keywords": [
       "dior",
       "shoes",
@@ -745,7 +746,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 999
     },
-    "priceCents": 35800,
+    "priceCents": 4650000,
     "keywords": [
       "dior",
       "shoes",
@@ -766,7 +767,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 412
     },
-    "priceCents": 13000,
+    "priceCents": 1690000,
     "keywords": [
       "dr.",
       "martens",
@@ -788,7 +789,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 369
     },
-    "priceCents": 16400,
+    "priceCents": 2130000,
     "keywords": [
       "dr.",
       "martens",
@@ -810,7 +811,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 814
     },
-    "priceCents": 33400,
+    "priceCents": 4340000,
     "keywords": [
       "ferragamo",
       "shoes",
@@ -831,7 +832,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 579
     },
-    "priceCents": 54400,
+    "priceCents": 7070000,
     "keywords": [
       "gucci",
       "shoes",
@@ -852,7 +853,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 1060
     },
-    "priceCents": 48100,
+    "priceCents": 6250000,
     "keywords": [
       "gucci",
       "shoes",
@@ -873,7 +874,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 817
     },
-    "priceCents": 63000,
+    "priceCents": 8190000,
     "keywords": [
       "gucci",
       "shoes",
@@ -894,7 +895,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 964
     },
-    "priceCents": 49700,
+    "priceCents": 6460000,
     "keywords": [
       "gucci",
       "shoes",
@@ -915,7 +916,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 578
     },
-    "priceCents": 29200,
+    "priceCents": 3800000,
     "keywords": [
       "gucci",
       "shoes",
@@ -936,7 +937,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 9
     },
-    "priceCents": 61500,
+    "priceCents": 8000000,
     "keywords": [
       "gucci",
       "shoes",
@@ -957,7 +958,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 183
     },
-    "priceCents": 69600,
+    "priceCents": 9050000,
     "keywords": [
       "gucci",
       "shoes",
@@ -978,7 +979,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 726
     },
-    "priceCents": 15600,
+    "priceCents": 2030000,
     "keywords": [
       "jordan",
       "shoes",
@@ -999,7 +1000,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 313
     },
-    "priceCents": 34500,
+    "priceCents": 4490000,
     "keywords": [
       "jordan",
       "shoes",
@@ -1020,7 +1021,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 984
     },
-    "priceCents": 19400,
+    "priceCents": 2520000,
     "keywords": [
       "jordan",
       "shoes",
@@ -1041,7 +1042,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 476
     },
-    "priceCents": 7700,
+    "priceCents": 1000000,
     "keywords": [
       "jordan",
       "shoes",
@@ -1062,7 +1063,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 278
     },
-    "priceCents": 11900,
+    "priceCents": 1550000,
     "keywords": [
       "jordan",
       "shoes",
@@ -1083,7 +1084,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 320
     },
-    "priceCents": 12300,
+    "priceCents": 1600000,
     "keywords": [
       "jordan",
       "shoes",
@@ -1104,7 +1105,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 71
     },
-    "priceCents": 15400,
+    "priceCents": 2000000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1125,7 +1126,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 165
     },
-    "priceCents": 13600,
+    "priceCents": 1770000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1146,7 +1147,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 743
     },
-    "priceCents": 12300,
+    "priceCents": 1600000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1167,7 +1168,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 23
     },
-    "priceCents": 8600,
+    "priceCents": 1120000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1188,7 +1189,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 950
     },
-    "priceCents": 7600,
+    "priceCents": 990000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1209,7 +1210,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 551
     },
-    "priceCents": 15200,
+    "priceCents": 1980000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1230,7 +1231,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 498
     },
-    "priceCents": 5000,
+    "priceCents": 650000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1251,7 +1252,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 457
     },
-    "priceCents": 10000,
+    "priceCents": 1300000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1272,7 +1273,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 49
     },
-    "priceCents": 20900,
+    "priceCents": 2720000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1293,7 +1294,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 756
     },
-    "priceCents": 16900,
+    "priceCents": 2200000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1314,7 +1315,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 283
     },
-    "priceCents": 15600,
+    "priceCents": 2030000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1335,7 +1336,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 262
     },
-    "priceCents": 6600,
+    "priceCents": 860000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1356,7 +1357,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1007
     },
-    "priceCents": 21400,
+    "priceCents": 2780000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1377,7 +1378,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 488
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1398,7 +1399,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 186
     },
-    "priceCents": 15300,
+    "priceCents": 1990000,
     "keywords": [
       "lacoste",
       "shoes",
@@ -1419,7 +1420,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 670
     },
-    "priceCents": 63300,
+    "priceCents": 8230000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1440,7 +1441,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1137
     },
-    "priceCents": 49400,
+    "priceCents": 6420000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1461,7 +1462,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 88
     },
-    "priceCents": 44500,
+    "priceCents": 5790000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1482,7 +1483,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 402
     },
-    "priceCents": 25600,
+    "priceCents": 3330000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1503,7 +1504,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 884
     },
-    "priceCents": 55500,
+    "priceCents": 7220000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1524,7 +1525,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1104
     },
-    "priceCents": 30000,
+    "priceCents": 3900000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1545,7 +1546,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 666
     },
-    "priceCents": 48400,
+    "priceCents": 6290000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1566,7 +1567,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 326
     },
-    "priceCents": 50600,
+    "priceCents": 6580000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1587,7 +1588,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 767
     },
-    "priceCents": 61300,
+    "priceCents": 7970000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1608,7 +1609,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 584
     },
-    "priceCents": 63900,
+    "priceCents": 8310000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1629,7 +1630,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1085
     },
-    "priceCents": 26100,
+    "priceCents": 3390000,
     "keywords": [
       "loewe",
       "shoes",
@@ -1650,7 +1651,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 535
     },
-    "priceCents": 44400,
+    "priceCents": 5770000,
     "keywords": [
       "louis",
       "vuitton",
@@ -1672,7 +1673,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 429
     },
-    "priceCents": 17900,
+    "priceCents": 2330000,
     "keywords": [
       "new",
       "balance",
@@ -1694,7 +1695,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 768
     },
-    "priceCents": 23000,
+    "priceCents": 2990000,
     "keywords": [
       "new",
       "balance",
@@ -1716,7 +1717,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 768
     },
-    "priceCents": 25700,
+    "priceCents": 3340000,
     "keywords": [
       "new",
       "balance",
@@ -1738,7 +1739,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 859
     },
-    "priceCents": 22600,
+    "priceCents": 2940000,
     "keywords": [
       "new",
       "balance",
@@ -1760,7 +1761,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 212
     },
-    "priceCents": 7000,
+    "priceCents": 910000,
     "keywords": [
       "new",
       "balance",
@@ -1782,7 +1783,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 448
     },
-    "priceCents": 16600,
+    "priceCents": 2160000,
     "keywords": [
       "new",
       "balance",
@@ -1804,7 +1805,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 676
     },
-    "priceCents": 12900,
+    "priceCents": 1680000,
     "keywords": [
       "new",
       "balance",
@@ -1826,7 +1827,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 753
     },
-    "priceCents": 15800,
+    "priceCents": 2050000,
     "keywords": [
       "new",
       "balance",
@@ -1848,7 +1849,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 979
     },
-    "priceCents": 27400,
+    "priceCents": 3560000,
     "keywords": [
       "new",
       "balance",
@@ -1870,7 +1871,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 195
     },
-    "priceCents": 7600,
+    "priceCents": 990000,
     "keywords": [
       "new",
       "balance",
@@ -1892,7 +1893,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 700
     },
-    "priceCents": 18500,
+    "priceCents": 2410000,
     "keywords": [
       "new",
       "balance",
@@ -1914,7 +1915,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 1104
     },
-    "priceCents": 26400,
+    "priceCents": 3430000,
     "keywords": [
       "new",
       "balance",
@@ -1936,7 +1937,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 818
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "new",
       "balance",
@@ -1958,7 +1959,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 997
     },
-    "priceCents": 11200,
+    "priceCents": 1460000,
     "keywords": [
       "new",
       "balance",
@@ -1980,7 +1981,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 994
     },
-    "priceCents": 10800,
+    "priceCents": 1400000,
     "keywords": [
       "new",
       "balance",
@@ -2002,7 +2003,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 935
     },
-    "priceCents": 27600,
+    "priceCents": 3590000,
     "keywords": [
       "new",
       "balance",
@@ -2024,7 +2025,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 64
     },
-    "priceCents": 11400,
+    "priceCents": 1480000,
     "keywords": [
       "new",
       "balance",
@@ -2046,7 +2047,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 396
     },
-    "priceCents": 27900,
+    "priceCents": 3630000,
     "keywords": [
       "new",
       "balance",
@@ -2068,7 +2069,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 602
     },
-    "priceCents": 6200,
+    "priceCents": 810000,
     "keywords": [
       "new",
       "balance",
@@ -2090,7 +2091,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 990
     },
-    "priceCents": 25700,
+    "priceCents": 3340000,
     "keywords": [
       "new",
       "balance",
@@ -2112,7 +2113,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 937
     },
-    "priceCents": 27200,
+    "priceCents": 3540000,
     "keywords": [
       "new",
       "balance",
@@ -2134,7 +2135,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 309
     },
-    "priceCents": 9600,
+    "priceCents": 1250000,
     "keywords": [
       "new",
       "balance",
@@ -2156,7 +2157,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 1063
     },
-    "priceCents": 18900,
+    "priceCents": 2460000,
     "keywords": [
       "new",
       "balance",
@@ -2178,7 +2179,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1153
     },
-    "priceCents": 25500,
+    "priceCents": 3320000,
     "keywords": [
       "new",
       "balance",
@@ -2200,7 +2201,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1008
     },
-    "priceCents": 12900,
+    "priceCents": 1680000,
     "keywords": [
       "new",
       "balance",
@@ -2222,7 +2223,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 687
     },
-    "priceCents": 23500,
+    "priceCents": 3060000,
     "keywords": [
       "new",
       "balance",
@@ -2244,7 +2245,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 1071
     },
-    "priceCents": 5600,
+    "priceCents": 730000,
     "keywords": [
       "new",
       "balance",
@@ -2266,7 +2267,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 30
     },
-    "priceCents": 25500,
+    "priceCents": 3320000,
     "keywords": [
       "new",
       "balance",
@@ -2288,7 +2289,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 501
     },
-    "priceCents": 12900,
+    "priceCents": 1680000,
     "keywords": [
       "new",
       "balance",
@@ -2310,7 +2311,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 898
     },
-    "priceCents": 26600,
+    "priceCents": 3460000,
     "keywords": [
       "new",
       "balance",
@@ -2332,7 +2333,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 313
     },
-    "priceCents": 9800,
+    "priceCents": 1270000,
     "keywords": [
       "new",
       "balance",
@@ -2354,7 +2355,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 1053
     },
-    "priceCents": 14000,
+    "priceCents": 1820000,
     "keywords": [
       "new",
       "balance",
@@ -2376,7 +2377,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 800
     },
-    "priceCents": 24700,
+    "priceCents": 3210000,
     "keywords": [
       "new",
       "balance",
@@ -2398,7 +2399,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1015
     },
-    "priceCents": 18000,
+    "priceCents": 2340000,
     "keywords": [
       "new",
       "balance",
@@ -2420,7 +2421,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 823
     },
-    "priceCents": 21700,
+    "priceCents": 2820000,
     "keywords": [
       "new",
       "balance",
@@ -2442,7 +2443,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 193
     },
-    "priceCents": 10300,
+    "priceCents": 1340000,
     "keywords": [
       "new",
       "balance",
@@ -2464,7 +2465,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1040
     },
-    "priceCents": 7400,
+    "priceCents": 960000,
     "keywords": [
       "new",
       "balance",
@@ -2486,7 +2487,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 883
     },
-    "priceCents": 5900,
+    "priceCents": 770000,
     "keywords": [
       "new",
       "balance",
@@ -2508,7 +2509,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1117
     },
-    "priceCents": 11300,
+    "priceCents": 1470000,
     "keywords": [
       "new",
       "balance",
@@ -2530,7 +2531,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 119
     },
-    "priceCents": 20100,
+    "priceCents": 2610000,
     "keywords": [
       "new",
       "balance",
@@ -2552,7 +2553,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 341
     },
-    "priceCents": 27600,
+    "priceCents": 3590000,
     "keywords": [
       "new",
       "balance",
@@ -2574,7 +2575,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 542
     },
-    "priceCents": 9200,
+    "priceCents": 1200000,
     "keywords": [
       "new",
       "balance",
@@ -2596,7 +2597,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 632
     },
-    "priceCents": 27200,
+    "priceCents": 3540000,
     "keywords": [
       "new",
       "balance",
@@ -2618,7 +2619,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 193
     },
-    "priceCents": 20900,
+    "priceCents": 2720000,
     "keywords": [
       "new",
       "balance",
@@ -2640,7 +2641,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 502
     },
-    "priceCents": 19600,
+    "priceCents": 2550000,
     "keywords": [
       "new",
       "balance",
@@ -2662,7 +2663,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 213
     },
-    "priceCents": 25600,
+    "priceCents": 3330000,
     "keywords": [
       "new",
       "balance",
@@ -2684,7 +2685,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 833
     },
-    "priceCents": 10600,
+    "priceCents": 1380000,
     "keywords": [
       "new",
       "balance",
@@ -2706,7 +2707,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 678
     },
-    "priceCents": 23500,
+    "priceCents": 3060000,
     "keywords": [
       "new",
       "balance",
@@ -2728,7 +2729,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 567
     },
-    "priceCents": 22200,
+    "priceCents": 2890000,
     "keywords": [
       "new",
       "balance",
@@ -2750,7 +2751,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 171
     },
-    "priceCents": 12500,
+    "priceCents": 1630000,
     "keywords": [
       "new",
       "balance",
@@ -2772,7 +2773,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 497
     },
-    "priceCents": 11500,
+    "priceCents": 1500000,
     "keywords": [
       "new",
       "balance",
@@ -2794,7 +2795,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 837
     },
-    "priceCents": 9700,
+    "priceCents": 1260000,
     "keywords": [
       "new",
       "balance",
@@ -2816,7 +2817,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 701
     },
-    "priceCents": 14100,
+    "priceCents": 1830000,
     "keywords": [
       "new",
       "balance",
@@ -2838,7 +2839,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 1111
     },
-    "priceCents": 28000,
+    "priceCents": 3640000,
     "keywords": [
       "new",
       "balance",
@@ -2860,7 +2861,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 950
     },
-    "priceCents": 11700,
+    "priceCents": 1520000,
     "keywords": [
       "new",
       "balance",
@@ -2882,7 +2883,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 216
     },
-    "priceCents": 16400,
+    "priceCents": 2130000,
     "keywords": [
       "new",
       "balance",
@@ -2904,7 +2905,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 235
     },
-    "priceCents": 9800,
+    "priceCents": 1270000,
     "keywords": [
       "new",
       "balance",
@@ -2926,7 +2927,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 352
     },
-    "priceCents": 17200,
+    "priceCents": 2240000,
     "keywords": [
       "new",
       "balance",
@@ -2948,7 +2949,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 376
     },
-    "priceCents": 25900,
+    "priceCents": 3370000,
     "keywords": [
       "new",
       "balance",
@@ -2970,7 +2971,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 732
     },
-    "priceCents": 17700,
+    "priceCents": 2300000,
     "keywords": [
       "new",
       "balance",
@@ -2992,7 +2993,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1048
     },
-    "priceCents": 12700,
+    "priceCents": 1650000,
     "keywords": [
       "new",
       "balance",
@@ -3014,7 +3015,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 1143
     },
-    "priceCents": 9800,
+    "priceCents": 1270000,
     "keywords": [
       "new",
       "balance",
@@ -3036,7 +3037,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1077
     },
-    "priceCents": 25900,
+    "priceCents": 3370000,
     "keywords": [
       "new",
       "balance",
@@ -3058,7 +3059,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 891
     },
-    "priceCents": 23100,
+    "priceCents": 3000000,
     "keywords": [
       "new",
       "balance",
@@ -3080,7 +3081,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 716
     },
-    "priceCents": 6000,
+    "priceCents": 780000,
     "keywords": [
       "new",
       "balance",
@@ -3102,7 +3103,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 943
     },
-    "priceCents": 13900,
+    "priceCents": 1810000,
     "keywords": [
       "new",
       "balance",
@@ -3124,7 +3125,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 610
     },
-    "priceCents": 10500,
+    "priceCents": 1370000,
     "keywords": [
       "new",
       "balance",
@@ -3146,7 +3147,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 156
     },
-    "priceCents": 22000,
+    "priceCents": 2860000,
     "keywords": [
       "new",
       "balance",
@@ -3168,7 +3169,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 1186
     },
-    "priceCents": 13500,
+    "priceCents": 1760000,
     "keywords": [
       "new",
       "balance",
@@ -3190,7 +3191,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 394
     },
-    "priceCents": 24700,
+    "priceCents": 3210000,
     "keywords": [
       "new",
       "balance",
@@ -3212,7 +3213,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 762
     },
-    "priceCents": 17500,
+    "priceCents": 2280000,
     "keywords": [
       "nike",
       "shoes",
@@ -3233,7 +3234,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 43
     },
-    "priceCents": 25900,
+    "priceCents": 3370000,
     "keywords": [
       "nike",
       "shoes",
@@ -3254,7 +3255,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 692
     },
-    "priceCents": 9500,
+    "priceCents": 1240000,
     "keywords": [
       "nike",
       "shoes",
@@ -3275,7 +3276,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 216
     },
-    "priceCents": 17800,
+    "priceCents": 2310000,
     "keywords": [
       "nike",
       "shoes",
@@ -3296,7 +3297,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 197
     },
-    "priceCents": 26300,
+    "priceCents": 3420000,
     "keywords": [
       "nike",
       "shoes",
@@ -3317,7 +3318,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 843
     },
-    "priceCents": 18200,
+    "priceCents": 2370000,
     "keywords": [
       "nike",
       "shoes",
@@ -3338,7 +3339,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 811
     },
-    "priceCents": 24800,
+    "priceCents": 3220000,
     "keywords": [
       "nike",
       "shoes",
@@ -3359,7 +3360,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1035
     },
-    "priceCents": 19900,
+    "priceCents": 2590000,
     "keywords": [
       "nike",
       "shoes",
@@ -3380,7 +3381,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 763
     },
-    "priceCents": 14400,
+    "priceCents": 1870000,
     "keywords": [
       "nike",
       "shoes",
@@ -3401,7 +3402,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 422
     },
-    "priceCents": 21400,
+    "priceCents": 2780000,
     "keywords": [
       "nike",
       "shoes",
@@ -3422,7 +3423,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 434
     },
-    "priceCents": 16100,
+    "priceCents": 2090000,
     "keywords": [
       "nike",
       "shoes",
@@ -3443,7 +3444,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 313
     },
-    "priceCents": 17600,
+    "priceCents": 2290000,
     "keywords": [
       "nike",
       "shoes",
@@ -3464,7 +3465,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 1135
     },
-    "priceCents": 29500,
+    "priceCents": 3840000,
     "keywords": [
       "nike",
       "shoes",
@@ -3485,7 +3486,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 1119
     },
-    "priceCents": 14200,
+    "priceCents": 1850000,
     "keywords": [
       "nike",
       "shoes",
@@ -3506,7 +3507,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 248
     },
-    "priceCents": 16100,
+    "priceCents": 2090000,
     "keywords": [
       "nike",
       "shoes",
@@ -3527,7 +3528,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 987
     },
-    "priceCents": 21900,
+    "priceCents": 2850000,
     "keywords": [
       "nike",
       "shoes",
@@ -3548,7 +3549,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 361
     },
-    "priceCents": 14900,
+    "priceCents": 1940000,
     "keywords": [
       "nike",
       "shoes",
@@ -3569,7 +3570,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1057
     },
-    "priceCents": 15900,
+    "priceCents": 2070000,
     "keywords": [
       "nike",
       "shoes",
@@ -3590,7 +3591,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 327
     },
-    "priceCents": 8000,
+    "priceCents": 1040000,
     "keywords": [
       "nike",
       "shoes",
@@ -3611,7 +3612,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 922
     },
-    "priceCents": 15600,
+    "priceCents": 2030000,
     "keywords": [
       "nike",
       "shoes",
@@ -3632,7 +3633,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 1095
     },
-    "priceCents": 21600,
+    "priceCents": 2810000,
     "keywords": [
       "nike",
       "shoes",
@@ -3653,7 +3654,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 116
     },
-    "priceCents": 22800,
+    "priceCents": 2960000,
     "keywords": [
       "nike",
       "shoes",
@@ -3674,7 +3675,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 657
     },
-    "priceCents": 29900,
+    "priceCents": 3890000,
     "keywords": [
       "nike",
       "shoes",
@@ -3695,7 +3696,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 426
     },
-    "priceCents": 15200,
+    "priceCents": 1980000,
     "keywords": [
       "nike",
       "shoes",
@@ -3716,7 +3717,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 269
     },
-    "priceCents": 9900,
+    "priceCents": 1290000,
     "keywords": [
       "nike",
       "shoes",
@@ -3737,7 +3738,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 528
     },
-    "priceCents": 11900,
+    "priceCents": 1550000,
     "keywords": [
       "nike",
       "shoes",
@@ -3758,7 +3759,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 187
     },
-    "priceCents": 10800,
+    "priceCents": 1400000,
     "keywords": [
       "nike",
       "shoes",
@@ -3779,7 +3780,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 551
     },
-    "priceCents": 13700,
+    "priceCents": 1780000,
     "keywords": [
       "nike",
       "shoes",
@@ -3800,7 +3801,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 174
     },
-    "priceCents": 8000,
+    "priceCents": 1040000,
     "keywords": [
       "nike",
       "shoes",
@@ -3821,7 +3822,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1151
     },
-    "priceCents": 14800,
+    "priceCents": 1920000,
     "keywords": [
       "nike",
       "shoes",
@@ -3842,7 +3843,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 536
     },
-    "priceCents": 23900,
+    "priceCents": 3110000,
     "keywords": [
       "nike",
       "shoes",
@@ -3863,7 +3864,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1014
     },
-    "priceCents": 29300,
+    "priceCents": 3810000,
     "keywords": [
       "nike",
       "shoes",
@@ -3884,7 +3885,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 559
     },
-    "priceCents": 8500,
+    "priceCents": 1110000,
     "keywords": [
       "nike",
       "shoes",
@@ -3905,7 +3906,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 213
     },
-    "priceCents": 27500,
+    "priceCents": 3580000,
     "keywords": [
       "nike",
       "shoes",
@@ -3926,7 +3927,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 168
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "nike",
       "shoes",
@@ -3947,7 +3948,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1093
     },
-    "priceCents": 23700,
+    "priceCents": 3080000,
     "keywords": [
       "nike",
       "shoes",
@@ -3968,7 +3969,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 544
     },
-    "priceCents": 11700,
+    "priceCents": 1520000,
     "keywords": [
       "nike",
       "shoes",
@@ -3989,7 +3990,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 445
     },
-    "priceCents": 23300,
+    "priceCents": 3030000,
     "keywords": [
       "nike",
       "shoes",
@@ -4010,7 +4011,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1191
     },
-    "priceCents": 27400,
+    "priceCents": 3560000,
     "keywords": [
       "nike",
       "shoes",
@@ -4031,7 +4032,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 460
     },
-    "priceCents": 11700,
+    "priceCents": 1520000,
     "keywords": [
       "nike",
       "shoes",
@@ -4052,7 +4053,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 1200
     },
-    "priceCents": 20700,
+    "priceCents": 2690000,
     "keywords": [
       "nike",
       "shoes",
@@ -4073,7 +4074,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 534
     },
-    "priceCents": 12600,
+    "priceCents": 1640000,
     "keywords": [
       "nike",
       "shoes",
@@ -4094,7 +4095,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 698
     },
-    "priceCents": 5600,
+    "priceCents": 730000,
     "keywords": [
       "nike",
       "shoes",
@@ -4115,7 +4116,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 932
     },
-    "priceCents": 5300,
+    "priceCents": 690000,
     "keywords": [
       "nike",
       "shoes",
@@ -4136,7 +4137,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 865
     },
-    "priceCents": 7500,
+    "priceCents": 980000,
     "keywords": [
       "nike",
       "shoes",
@@ -4157,7 +4158,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 826
     },
-    "priceCents": 23600,
+    "priceCents": 3070000,
     "keywords": [
       "nike",
       "shoes",
@@ -4178,7 +4179,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 633
     },
-    "priceCents": 23500,
+    "priceCents": 3060000,
     "keywords": [
       "nike",
       "shoes",
@@ -4199,7 +4200,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 965
     },
-    "priceCents": 11600,
+    "priceCents": 1510000,
     "keywords": [
       "nike",
       "shoes",
@@ -4220,7 +4221,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 168
     },
-    "priceCents": 27900,
+    "priceCents": 3630000,
     "keywords": [
       "nike",
       "shoes",
@@ -4241,7 +4242,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 185
     },
-    "priceCents": 19200,
+    "priceCents": 2500000,
     "keywords": [
       "nike",
       "shoes",
@@ -4262,7 +4263,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 884
     },
-    "priceCents": 23900,
+    "priceCents": 3110000,
     "keywords": [
       "nike",
       "shoes",
@@ -4283,7 +4284,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 918
     },
-    "priceCents": 21900,
+    "priceCents": 2850000,
     "keywords": [
       "nike",
       "shoes",
@@ -4304,7 +4305,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 792
     },
-    "priceCents": 21100,
+    "priceCents": 2740000,
     "keywords": [
       "nike",
       "shoes",
@@ -4325,7 +4326,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 602
     },
-    "priceCents": 26100,
+    "priceCents": 3390000,
     "keywords": [
       "nike",
       "shoes",
@@ -4346,7 +4347,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 1126
     },
-    "priceCents": 17900,
+    "priceCents": 2330000,
     "keywords": [
       "nike",
       "shoes",
@@ -4367,7 +4368,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 33
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "nike",
       "shoes",
@@ -4388,7 +4389,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 118
     },
-    "priceCents": 22500,
+    "priceCents": 2930000,
     "keywords": [
       "nike",
       "shoes",
@@ -4409,7 +4410,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 831
     },
-    "priceCents": 27000,
+    "priceCents": 3510000,
     "keywords": [
       "nike",
       "shoes",
@@ -4430,7 +4431,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 788
     },
-    "priceCents": 16200,
+    "priceCents": 2110000,
     "keywords": [
       "nike",
       "shoes",
@@ -4451,7 +4452,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 454
     },
-    "priceCents": 13300,
+    "priceCents": 1730000,
     "keywords": [
       "nike",
       "shoes",
@@ -4472,7 +4473,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 380
     },
-    "priceCents": 18500,
+    "priceCents": 2410000,
     "keywords": [
       "nike",
       "shoes",
@@ -4493,7 +4494,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 64
     },
-    "priceCents": 19500,
+    "priceCents": 2540000,
     "keywords": [
       "nike",
       "shoes",
@@ -4514,7 +4515,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1031
     },
-    "priceCents": 16700,
+    "priceCents": 2170000,
     "keywords": [
       "nike",
       "shoes",
@@ -4535,7 +4536,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 691
     },
-    "priceCents": 22000,
+    "priceCents": 2860000,
     "keywords": [
       "nike",
       "shoes",
@@ -4556,7 +4557,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 264
     },
-    "priceCents": 22600,
+    "priceCents": 2940000,
     "keywords": [
       "nike",
       "shoes",
@@ -4577,7 +4578,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 746
     },
-    "priceCents": 17200,
+    "priceCents": 2240000,
     "keywords": [
       "nike",
       "shoes",
@@ -4598,7 +4599,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 438
     },
-    "priceCents": 16200,
+    "priceCents": 2110000,
     "keywords": [
       "nike",
       "shoes",
@@ -4619,7 +4620,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 226
     },
-    "priceCents": 29000,
+    "priceCents": 3770000,
     "keywords": [
       "nike",
       "shoes",
@@ -4640,7 +4641,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 278
     },
-    "priceCents": 25600,
+    "priceCents": 3330000,
     "keywords": [
       "nike",
       "shoes",
@@ -4661,7 +4662,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 229
     },
-    "priceCents": 8300,
+    "priceCents": 1080000,
     "keywords": [
       "nike",
       "shoes",
@@ -4682,7 +4683,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 372
     },
-    "priceCents": 22600,
+    "priceCents": 2940000,
     "keywords": [
       "nike",
       "shoes",
@@ -4703,7 +4704,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 898
     },
-    "priceCents": 25400,
+    "priceCents": 3300000,
     "keywords": [
       "nike",
       "shoes",
@@ -4724,7 +4725,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 622
     },
-    "priceCents": 10600,
+    "priceCents": 1380000,
     "keywords": [
       "nike",
       "shoes",
@@ -4745,7 +4746,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 765
     },
-    "priceCents": 28400,
+    "priceCents": 3690000,
     "keywords": [
       "nike",
       "shoes",
@@ -4766,7 +4767,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 226
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "nike",
       "shoes",
@@ -4787,7 +4788,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 1057
     },
-    "priceCents": 21900,
+    "priceCents": 2850000,
     "keywords": [
       "nike",
       "shoes",
@@ -4808,7 +4809,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 1074
     },
-    "priceCents": 14900,
+    "priceCents": 1940000,
     "keywords": [
       "nike",
       "shoes",
@@ -4829,7 +4830,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 959
     },
-    "priceCents": 28200,
+    "priceCents": 3670000,
     "keywords": [
       "nike",
       "shoes",
@@ -4850,7 +4851,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 310
     },
-    "priceCents": 10600,
+    "priceCents": 1380000,
     "keywords": [
       "nike",
       "shoes",
@@ -4871,7 +4872,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1050
     },
-    "priceCents": 9200,
+    "priceCents": 1200000,
     "keywords": [
       "nike",
       "shoes",
@@ -4892,7 +4893,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1115
     },
-    "priceCents": 28700,
+    "priceCents": 3730000,
     "keywords": [
       "nike",
       "shoes",
@@ -4913,7 +4914,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 613
     },
-    "priceCents": 23100,
+    "priceCents": 3000000,
     "keywords": [
       "nike",
       "shoes",
@@ -4934,7 +4935,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 945
     },
-    "priceCents": 7200,
+    "priceCents": 940000,
     "keywords": [
       "nike",
       "shoes",
@@ -4955,7 +4956,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 698
     },
-    "priceCents": 28500,
+    "priceCents": 3710000,
     "keywords": [
       "nike",
       "shoes",
@@ -4976,7 +4977,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 452
     },
-    "priceCents": 24300,
+    "priceCents": 3160000,
     "keywords": [
       "nike",
       "shoes",
@@ -4997,7 +4998,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 583
     },
-    "priceCents": 7800,
+    "priceCents": 1010000,
     "keywords": [
       "nike",
       "shoes",
@@ -5018,7 +5019,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 1128
     },
-    "priceCents": 11000,
+    "priceCents": 1430000,
     "keywords": [
       "nike",
       "shoes",
@@ -5039,7 +5040,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 403
     },
-    "priceCents": 12100,
+    "priceCents": 1570000,
     "keywords": [
       "nike",
       "shoes",
@@ -5060,7 +5061,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1110
     },
-    "priceCents": 26200,
+    "priceCents": 3410000,
     "keywords": [
       "nike",
       "shoes",
@@ -5081,7 +5082,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 17
     },
-    "priceCents": 19400,
+    "priceCents": 2520000,
     "keywords": [
       "nike",
       "shoes",
@@ -5102,7 +5103,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 224
     },
-    "priceCents": 14000,
+    "priceCents": 1820000,
     "keywords": [
       "nike",
       "shoes",
@@ -5123,7 +5124,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 921
     },
-    "priceCents": 19800,
+    "priceCents": 2570000,
     "keywords": [
       "nike",
       "shoes",
@@ -5144,7 +5145,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 884
     },
-    "priceCents": 5800,
+    "priceCents": 750000,
     "keywords": [
       "nike",
       "shoes",
@@ -5165,7 +5166,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 429
     },
-    "priceCents": 26700,
+    "priceCents": 3470000,
     "keywords": [
       "nike",
       "shoes",
@@ -5186,7 +5187,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 947
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "nike",
       "shoes",
@@ -5207,7 +5208,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 168
     },
-    "priceCents": 14900,
+    "priceCents": 1940000,
     "keywords": [
       "nike",
       "shoes",
@@ -5228,7 +5229,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 384
     },
-    "priceCents": 22300,
+    "priceCents": 2900000,
     "keywords": [
       "nike",
       "shoes",
@@ -5249,7 +5250,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 598
     },
-    "priceCents": 13500,
+    "priceCents": 1760000,
     "keywords": [
       "nike",
       "shoes",
@@ -5270,7 +5271,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1185
     },
-    "priceCents": 12500,
+    "priceCents": 1630000,
     "keywords": [
       "nike",
       "shoes",
@@ -5291,7 +5292,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 759
     },
-    "priceCents": 18800,
+    "priceCents": 2440000,
     "keywords": [
       "nike",
       "shoes",
@@ -5312,7 +5313,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 505
     },
-    "priceCents": 13300,
+    "priceCents": 1730000,
     "keywords": [
       "nike",
       "shoes",
@@ -5333,7 +5334,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 16
     },
-    "priceCents": 16600,
+    "priceCents": 2160000,
     "keywords": [
       "on",
       "shoes",
@@ -5354,7 +5355,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 937
     },
-    "priceCents": 18000,
+    "priceCents": 2340000,
     "keywords": [
       "on",
       "shoes",
@@ -5375,7 +5376,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 219
     },
-    "priceCents": 16400,
+    "priceCents": 2130000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5396,7 +5397,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 535
     },
-    "priceCents": 12100,
+    "priceCents": 1570000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5417,7 +5418,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 967
     },
-    "priceCents": 9400,
+    "priceCents": 1220000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5438,7 +5439,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 725
     },
-    "priceCents": 15700,
+    "priceCents": 2040000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5459,7 +5460,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 1110
     },
-    "priceCents": 8800,
+    "priceCents": 1140000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5480,7 +5481,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 733
     },
-    "priceCents": 16500,
+    "priceCents": 2150000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5501,7 +5502,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1086
     },
-    "priceCents": 3900,
+    "priceCents": 510000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5522,7 +5523,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 903
     },
-    "priceCents": 11200,
+    "priceCents": 1460000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5543,7 +5544,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 981
     },
-    "priceCents": 16200,
+    "priceCents": 2110000,
     "keywords": [
       "skechers",
       "shoes",
@@ -5564,7 +5565,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 1080
     },
-    "priceCents": 25200,
+    "priceCents": 3280000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5585,7 +5586,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 671
     },
-    "priceCents": 15600,
+    "priceCents": 2030000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5606,7 +5607,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1009
     },
-    "priceCents": 23300,
+    "priceCents": 3030000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5627,7 +5628,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 60
     },
-    "priceCents": 18100,
+    "priceCents": 2350000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5648,7 +5649,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 213
     },
-    "priceCents": 25200,
+    "priceCents": 3280000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5669,7 +5670,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 989
     },
-    "priceCents": 22700,
+    "priceCents": 2950000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5690,7 +5691,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 96
     },
-    "priceCents": 19000,
+    "priceCents": 2470000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5711,7 +5712,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1176
     },
-    "priceCents": 24400,
+    "priceCents": 3170000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5732,7 +5733,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 369
     },
-    "priceCents": 14400,
+    "priceCents": 1870000,
     "keywords": [
       "timberland",
       "shoes",
@@ -5753,7 +5754,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 66
     },
-    "priceCents": 10900,
+    "priceCents": 1420000,
     "keywords": [
       "tommy",
       "hilfiger",
@@ -5775,7 +5776,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1043
     },
-    "priceCents": 7000,
+    "priceCents": 910000,
     "keywords": [
       "tommy",
       "hilfiger",
@@ -5797,7 +5798,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 927
     },
-    "priceCents": 16900,
+    "priceCents": 2200000,
     "keywords": [
       "tommy",
       "hilfiger",
@@ -5819,7 +5820,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 416
     },
-    "priceCents": 11600,
+    "priceCents": 1510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5841,7 +5842,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1013
     },
-    "priceCents": 5200,
+    "priceCents": 680000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5863,7 +5864,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 303
     },
-    "priceCents": 7600,
+    "priceCents": 990000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5885,7 +5886,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1192
     },
-    "priceCents": 6000,
+    "priceCents": 780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5907,7 +5908,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 587
     },
-    "priceCents": 10200,
+    "priceCents": 1330000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5929,7 +5930,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 771
     },
-    "priceCents": 12500,
+    "priceCents": 1630000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5951,7 +5952,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 883
     },
-    "priceCents": 2100,
+    "priceCents": 270000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5973,7 +5974,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1036
     },
-    "priceCents": 4500,
+    "priceCents": 590000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -5995,7 +5996,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 907
     },
-    "priceCents": 7600,
+    "priceCents": 990000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6017,7 +6018,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1175
     },
-    "priceCents": 6800,
+    "priceCents": 880000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6039,7 +6040,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 793
     },
-    "priceCents": 6000,
+    "priceCents": 780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6061,7 +6062,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1190
     },
-    "priceCents": 2700,
+    "priceCents": 350000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6083,7 +6084,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1127
     },
-    "priceCents": 3500,
+    "priceCents": 460000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6105,7 +6106,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1091
     },
-    "priceCents": 2300,
+    "priceCents": 300000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6127,7 +6128,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 120
     },
-    "priceCents": 10600,
+    "priceCents": 1380000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6149,7 +6150,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 461
     },
-    "priceCents": 7100,
+    "priceCents": 920000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6171,7 +6172,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 359
     },
-    "priceCents": 7300,
+    "priceCents": 950000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6193,7 +6194,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 34
     },
-    "priceCents": 3800,
+    "priceCents": 490000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6215,7 +6216,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 969
     },
-    "priceCents": 2400,
+    "priceCents": 310000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6237,7 +6238,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 298
     },
-    "priceCents": 3400,
+    "priceCents": 440000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6259,7 +6260,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 980
     },
-    "priceCents": 5400,
+    "priceCents": 700000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6281,7 +6282,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 106
     },
-    "priceCents": 13800,
+    "priceCents": 1790000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6303,7 +6304,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 970
     },
-    "priceCents": 5100,
+    "priceCents": 660000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6325,7 +6326,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 567
     },
-    "priceCents": 11100,
+    "priceCents": 1440000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6347,7 +6348,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 328
     },
-    "priceCents": 7800,
+    "priceCents": 1010000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6369,7 +6370,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 565
     },
-    "priceCents": 11000,
+    "priceCents": 1430000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6391,7 +6392,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 751
     },
-    "priceCents": 5600,
+    "priceCents": 730000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6413,7 +6414,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 496
     },
-    "priceCents": 10000,
+    "priceCents": 1300000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6435,7 +6436,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 544
     },
-    "priceCents": 2000,
+    "priceCents": 260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6457,7 +6458,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 969
     },
-    "priceCents": 7200,
+    "priceCents": 940000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6479,7 +6480,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1086
     },
-    "priceCents": 13900,
+    "priceCents": 1810000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6501,7 +6502,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 198
     },
-    "priceCents": 13500,
+    "priceCents": 1760000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6523,7 +6524,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 652
     },
-    "priceCents": 4200,
+    "priceCents": 550000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6545,7 +6546,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 725
     },
-    "priceCents": 3900,
+    "priceCents": 510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6567,7 +6568,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 197
     },
-    "priceCents": 4300,
+    "priceCents": 560000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6589,7 +6590,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 89
     },
-    "priceCents": 9000,
+    "priceCents": 1170000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6611,7 +6612,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1174
     },
-    "priceCents": 14700,
+    "priceCents": 1910000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6633,7 +6634,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 445
     },
-    "priceCents": 3500,
+    "priceCents": 460000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6655,7 +6656,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 647
     },
-    "priceCents": 4100,
+    "priceCents": 530000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6677,7 +6678,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 1121
     },
-    "priceCents": 14300,
+    "priceCents": 1860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6699,7 +6700,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 955
     },
-    "priceCents": 9400,
+    "priceCents": 1220000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6721,7 +6722,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 581
     },
-    "priceCents": 14300,
+    "priceCents": 1860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6743,7 +6744,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 625
     },
-    "priceCents": 2400,
+    "priceCents": 310000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6765,7 +6766,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 881
     },
-    "priceCents": 9200,
+    "priceCents": 1200000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6787,7 +6788,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1168
     },
-    "priceCents": 13400,
+    "priceCents": 1740000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6809,7 +6810,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1086
     },
-    "priceCents": 12200,
+    "priceCents": 1590000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6831,7 +6832,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1034
     },
-    "priceCents": 11900,
+    "priceCents": 1550000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6853,7 +6854,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 472
     },
-    "priceCents": 5700,
+    "priceCents": 740000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6875,7 +6876,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 877
     },
-    "priceCents": 6600,
+    "priceCents": 860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6897,7 +6898,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1051
     },
-    "priceCents": 4000,
+    "priceCents": 520000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6919,7 +6920,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 523
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6941,7 +6942,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 220
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6963,7 +6964,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 382
     },
-    "priceCents": 5300,
+    "priceCents": 690000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -6985,7 +6986,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 804
     },
-    "priceCents": 5500,
+    "priceCents": 720000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7007,7 +7008,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1105
     },
-    "priceCents": 5300,
+    "priceCents": 690000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7029,7 +7030,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 716
     },
-    "priceCents": 5700,
+    "priceCents": 740000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7051,7 +7052,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 597
     },
-    "priceCents": 3100,
+    "priceCents": 400000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7073,7 +7074,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 179
     },
-    "priceCents": 4100,
+    "priceCents": 530000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7095,7 +7096,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 782
     },
-    "priceCents": 5800,
+    "priceCents": 750000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7117,7 +7118,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 231
     },
-    "priceCents": 10300,
+    "priceCents": 1340000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7139,7 +7140,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 812
     },
-    "priceCents": 3600,
+    "priceCents": 470000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7161,7 +7162,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 542
     },
-    "priceCents": 3000,
+    "priceCents": 390000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7183,7 +7184,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 251
     },
-    "priceCents": 8800,
+    "priceCents": 1140000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7205,7 +7206,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 1048
     },
-    "priceCents": 9400,
+    "priceCents": 1220000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7227,7 +7228,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1028
     },
-    "priceCents": 13500,
+    "priceCents": 1760000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7249,7 +7250,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 424
     },
-    "priceCents": 4000,
+    "priceCents": 520000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7271,7 +7272,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 554
     },
-    "priceCents": 8400,
+    "priceCents": 1090000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7293,7 +7294,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 358
     },
-    "priceCents": 10900,
+    "priceCents": 1420000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7315,7 +7316,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 133
     },
-    "priceCents": 6300,
+    "priceCents": 820000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7337,7 +7338,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1116
     },
-    "priceCents": 9700,
+    "priceCents": 1260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7359,7 +7360,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 176
     },
-    "priceCents": 14800,
+    "priceCents": 1920000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7381,7 +7382,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 220
     },
-    "priceCents": 4000,
+    "priceCents": 520000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7403,7 +7404,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 794
     },
-    "priceCents": 9700,
+    "priceCents": 1260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7425,7 +7426,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1099
     },
-    "priceCents": 2100,
+    "priceCents": 270000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7447,7 +7448,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 163
     },
-    "priceCents": 3900,
+    "priceCents": 510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7469,7 +7470,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 718
     },
-    "priceCents": 5500,
+    "priceCents": 720000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7491,7 +7492,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 765
     },
-    "priceCents": 8400,
+    "priceCents": 1090000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7513,7 +7514,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 417
     },
-    "priceCents": 10800,
+    "priceCents": 1400000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7535,7 +7536,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 895
     },
-    "priceCents": 12900,
+    "priceCents": 1680000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7557,7 +7558,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 29
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7579,7 +7580,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 66
     },
-    "priceCents": 12100,
+    "priceCents": 1570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7601,7 +7602,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 743
     },
-    "priceCents": 14000,
+    "priceCents": 1820000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7623,7 +7624,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 67
     },
-    "priceCents": 12900,
+    "priceCents": 1680000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7645,7 +7646,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 925
     },
-    "priceCents": 8300,
+    "priceCents": 1080000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7667,7 +7668,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 830
     },
-    "priceCents": 5100,
+    "priceCents": 660000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7689,7 +7690,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 468
     },
-    "priceCents": 6100,
+    "priceCents": 790000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7711,7 +7712,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 168
     },
-    "priceCents": 14700,
+    "priceCents": 1910000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7733,7 +7734,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 309
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7755,7 +7756,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 372
     },
-    "priceCents": 8900,
+    "priceCents": 1160000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7777,7 +7778,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 869
     },
-    "priceCents": 3100,
+    "priceCents": 400000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7799,7 +7800,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 1096
     },
-    "priceCents": 7700,
+    "priceCents": 1000000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7821,7 +7822,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 460
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7843,7 +7844,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 975
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7865,7 +7866,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 486
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7887,7 +7888,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 175
     },
-    "priceCents": 13300,
+    "priceCents": 1730000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7909,7 +7910,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 671
     },
-    "priceCents": 6500,
+    "priceCents": 850000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7931,7 +7932,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 561
     },
-    "priceCents": 8600,
+    "priceCents": 1120000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7953,7 +7954,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1013
     },
-    "priceCents": 7900,
+    "priceCents": 1030000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7975,7 +7976,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 802
     },
-    "priceCents": 2400,
+    "priceCents": 310000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -7997,7 +7998,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 8
     },
-    "priceCents": 3000,
+    "priceCents": 390000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8019,7 +8020,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 950
     },
-    "priceCents": 8200,
+    "priceCents": 1070000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8041,7 +8042,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 694
     },
-    "priceCents": 2000,
+    "priceCents": 260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8063,7 +8064,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 487
     },
-    "priceCents": 5700,
+    "priceCents": 740000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8085,7 +8086,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 83
     },
-    "priceCents": 9900,
+    "priceCents": 1290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8107,7 +8108,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 604
     },
-    "priceCents": 7100,
+    "priceCents": 920000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8129,7 +8130,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 277
     },
-    "priceCents": 5300,
+    "priceCents": 690000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8151,7 +8152,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 298
     },
-    "priceCents": 6900,
+    "priceCents": 900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8173,7 +8174,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 926
     },
-    "priceCents": 2500,
+    "priceCents": 330000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8195,7 +8196,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 931
     },
-    "priceCents": 9800,
+    "priceCents": 1270000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8217,7 +8218,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1112
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8239,7 +8240,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 942
     },
-    "priceCents": 14300,
+    "priceCents": 1860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8261,7 +8262,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 961
     },
-    "priceCents": 6000,
+    "priceCents": 780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8283,7 +8284,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 356
     },
-    "priceCents": 6600,
+    "priceCents": 860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8305,7 +8306,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 652
     },
-    "priceCents": 12200,
+    "priceCents": 1590000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8327,7 +8328,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 1071
     },
-    "priceCents": 9700,
+    "priceCents": 1260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8349,7 +8350,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 775
     },
-    "priceCents": 6800,
+    "priceCents": 880000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8371,7 +8372,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 70
     },
-    "priceCents": 10800,
+    "priceCents": 1400000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8393,7 +8394,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 604
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8415,7 +8416,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 382
     },
-    "priceCents": 4500,
+    "priceCents": 590000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8437,7 +8438,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 504
     },
-    "priceCents": 10500,
+    "priceCents": 1370000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8459,7 +8460,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 70
     },
-    "priceCents": 9900,
+    "priceCents": 1290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8481,7 +8482,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 78
     },
-    "priceCents": 9000,
+    "priceCents": 1170000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8503,7 +8504,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 9
     },
-    "priceCents": 3600,
+    "priceCents": 470000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8525,7 +8526,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 865
     },
-    "priceCents": 11000,
+    "priceCents": 1430000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8547,7 +8548,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 43
     },
-    "priceCents": 9100,
+    "priceCents": 1180000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8569,7 +8570,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1060
     },
-    "priceCents": 11400,
+    "priceCents": 1480000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8591,7 +8592,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 572
     },
-    "priceCents": 11700,
+    "priceCents": 1520000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8613,7 +8614,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 411
     },
-    "priceCents": 9100,
+    "priceCents": 1180000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8635,7 +8636,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 722
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8657,7 +8658,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 116
     },
-    "priceCents": 3500,
+    "priceCents": 460000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8679,7 +8680,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 626
     },
-    "priceCents": 4400,
+    "priceCents": 570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8701,7 +8702,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 927
     },
-    "priceCents": 14600,
+    "priceCents": 1900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8723,7 +8724,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 221
     },
-    "priceCents": 10700,
+    "priceCents": 1390000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8745,7 +8746,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 214
     },
-    "priceCents": 9900,
+    "priceCents": 1290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8767,7 +8768,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 195
     },
-    "priceCents": 3900,
+    "priceCents": 510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8789,7 +8790,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 350
     },
-    "priceCents": 7700,
+    "priceCents": 1000000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8811,7 +8812,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 223
     },
-    "priceCents": 5000,
+    "priceCents": 650000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8833,7 +8834,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 5
     },
-    "priceCents": 10300,
+    "priceCents": 1340000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8855,7 +8856,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 10
     },
-    "priceCents": 7200,
+    "priceCents": 940000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8877,7 +8878,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 426
     },
-    "priceCents": 3000,
+    "priceCents": 390000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8899,7 +8900,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 91
     },
-    "priceCents": 7500,
+    "priceCents": 980000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8921,7 +8922,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1183
     },
-    "priceCents": 2200,
+    "priceCents": 290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8943,7 +8944,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 638
     },
-    "priceCents": 7500,
+    "priceCents": 980000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8965,7 +8966,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 273
     },
-    "priceCents": 8500,
+    "priceCents": 1110000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -8987,7 +8988,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 951
     },
-    "priceCents": 6300,
+    "priceCents": 820000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9009,7 +9010,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 997
     },
-    "priceCents": 3900,
+    "priceCents": 510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9031,7 +9032,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 309
     },
-    "priceCents": 12100,
+    "priceCents": 1570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9053,7 +9054,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 704
     },
-    "priceCents": 6600,
+    "priceCents": 860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9075,7 +9076,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 689
     },
-    "priceCents": 10500,
+    "priceCents": 1370000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9097,7 +9098,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 219
     },
-    "priceCents": 4400,
+    "priceCents": 570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9119,7 +9120,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 759
     },
-    "priceCents": 10600,
+    "priceCents": 1380000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9141,7 +9142,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 990
     },
-    "priceCents": 14300,
+    "priceCents": 1860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9163,7 +9164,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 620
     },
-    "priceCents": 2700,
+    "priceCents": 350000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9185,7 +9186,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 5
     },
-    "priceCents": 7300,
+    "priceCents": 950000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9207,7 +9208,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 195
     },
-    "priceCents": 2300,
+    "priceCents": 300000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9229,7 +9230,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 597
     },
-    "priceCents": 12400,
+    "priceCents": 1610000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9251,7 +9252,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 368
     },
-    "priceCents": 9300,
+    "priceCents": 1210000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9273,7 +9274,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 641
     },
-    "priceCents": 12900,
+    "priceCents": 1680000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9295,7 +9296,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 601
     },
-    "priceCents": 3900,
+    "priceCents": 510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9317,7 +9318,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 926
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9339,7 +9340,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 595
     },
-    "priceCents": 9000,
+    "priceCents": 1170000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9361,7 +9362,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1129
     },
-    "priceCents": 13100,
+    "priceCents": 1700000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9383,7 +9384,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 834
     },
-    "priceCents": 8500,
+    "priceCents": 1110000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9405,7 +9406,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 957
     },
-    "priceCents": 8800,
+    "priceCents": 1140000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9427,7 +9428,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 448
     },
-    "priceCents": 13700,
+    "priceCents": 1780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9449,7 +9450,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 1143
     },
-    "priceCents": 9500,
+    "priceCents": 1240000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9471,7 +9472,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 453
     },
-    "priceCents": 9200,
+    "priceCents": 1200000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9493,7 +9494,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1134
     },
-    "priceCents": 14600,
+    "priceCents": 1900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9515,7 +9516,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 326
     },
-    "priceCents": 10400,
+    "priceCents": 1350000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9537,7 +9538,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 223
     },
-    "priceCents": 7300,
+    "priceCents": 950000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9559,7 +9560,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1167
     },
-    "priceCents": 6900,
+    "priceCents": 900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9581,7 +9582,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 967
     },
-    "priceCents": 10400,
+    "priceCents": 1350000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9603,7 +9604,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 49
     },
-    "priceCents": 4100,
+    "priceCents": 530000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9625,7 +9626,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 917
     },
-    "priceCents": 14200,
+    "priceCents": 1850000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9647,7 +9648,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 677
     },
-    "priceCents": 6900,
+    "priceCents": 900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9669,7 +9670,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 110
     },
-    "priceCents": 9600,
+    "priceCents": 1250000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9691,7 +9692,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 219
     },
-    "priceCents": 4000,
+    "priceCents": 520000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9713,7 +9714,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 110
     },
-    "priceCents": 2400,
+    "priceCents": 310000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9735,7 +9736,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 849
     },
-    "priceCents": 2100,
+    "priceCents": 270000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9757,7 +9758,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 955
     },
-    "priceCents": 10600,
+    "priceCents": 1380000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9779,7 +9780,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 923
     },
-    "priceCents": 5100,
+    "priceCents": 660000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9801,7 +9802,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 799
     },
-    "priceCents": 4400,
+    "priceCents": 570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9823,7 +9824,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 183
     },
-    "priceCents": 13900,
+    "priceCents": 1810000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9845,7 +9846,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1118
     },
-    "priceCents": 10400,
+    "priceCents": 1350000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9867,7 +9868,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 801
     },
-    "priceCents": 14600,
+    "priceCents": 1900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9889,7 +9890,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 858
     },
-    "priceCents": 6600,
+    "priceCents": 860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9911,7 +9912,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 502
     },
-    "priceCents": 14700,
+    "priceCents": 1910000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9933,7 +9934,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 432
     },
-    "priceCents": 6100,
+    "priceCents": 790000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9955,7 +9956,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1004
     },
-    "priceCents": 11600,
+    "priceCents": 1510000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9977,7 +9978,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1117
     },
-    "priceCents": 2000,
+    "priceCents": 260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -9999,7 +10000,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 198
     },
-    "priceCents": 4400,
+    "priceCents": 570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10021,7 +10022,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 117
     },
-    "priceCents": 3400,
+    "priceCents": 440000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10043,7 +10044,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 323
     },
-    "priceCents": 4600,
+    "priceCents": 600000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10065,7 +10066,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 18
     },
-    "priceCents": 4600,
+    "priceCents": 600000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10087,7 +10088,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 295
     },
-    "priceCents": 2200,
+    "priceCents": 290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10109,7 +10110,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1137
     },
-    "priceCents": 9200,
+    "priceCents": 1200000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10131,7 +10132,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 78
     },
-    "priceCents": 7200,
+    "priceCents": 940000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10153,7 +10154,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1194
     },
-    "priceCents": 3500,
+    "priceCents": 460000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10175,7 +10176,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 809
     },
-    "priceCents": 2400,
+    "priceCents": 310000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10197,7 +10198,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 189
     },
-    "priceCents": 4500,
+    "priceCents": 590000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10219,7 +10220,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 772
     },
-    "priceCents": 7800,
+    "priceCents": 1010000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10241,7 +10242,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 446
     },
-    "priceCents": 7100,
+    "priceCents": 920000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10263,7 +10264,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 620
     },
-    "priceCents": 13600,
+    "priceCents": 1770000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10285,7 +10286,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 782
     },
-    "priceCents": 13700,
+    "priceCents": 1780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10307,7 +10308,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 71
     },
-    "priceCents": 2800,
+    "priceCents": 360000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10329,7 +10330,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 374
     },
-    "priceCents": 3200,
+    "priceCents": 420000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10351,7 +10352,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1056
     },
-    "priceCents": 8900,
+    "priceCents": 1160000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10373,7 +10374,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1179
     },
-    "priceCents": 10900,
+    "priceCents": 1420000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10395,7 +10396,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 1135
     },
-    "priceCents": 3500,
+    "priceCents": 460000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10417,7 +10418,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 669
     },
-    "priceCents": 14600,
+    "priceCents": 1900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10439,7 +10440,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 171
     },
-    "priceCents": 6500,
+    "priceCents": 850000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10461,7 +10462,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 1089
     },
-    "priceCents": 8800,
+    "priceCents": 1140000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10483,7 +10484,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 117
     },
-    "priceCents": 14700,
+    "priceCents": 1910000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10505,7 +10506,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 142
     },
-    "priceCents": 4600,
+    "priceCents": 600000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10527,7 +10528,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 788
     },
-    "priceCents": 7600,
+    "priceCents": 990000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10549,7 +10550,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 344
     },
-    "priceCents": 5800,
+    "priceCents": 750000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10571,7 +10572,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 26
     },
-    "priceCents": 10300,
+    "priceCents": 1340000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10593,7 +10594,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1101
     },
-    "priceCents": 13600,
+    "priceCents": 1770000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10615,7 +10616,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 263
     },
-    "priceCents": 4700,
+    "priceCents": 610000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10637,7 +10638,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 943
     },
-    "priceCents": 7400,
+    "priceCents": 960000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10659,7 +10660,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 6
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10681,7 +10682,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 913
     },
-    "priceCents": 14200,
+    "priceCents": 1850000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10703,7 +10704,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 312
     },
-    "priceCents": 6800,
+    "priceCents": 880000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10725,7 +10726,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 505
     },
-    "priceCents": 5800,
+    "priceCents": 750000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10747,7 +10748,7 @@ const catalogProducts = [
       "stars": 3.5,
       "count": 517
     },
-    "priceCents": 12100,
+    "priceCents": 1570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10769,7 +10770,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 78
     },
-    "priceCents": 2200,
+    "priceCents": 290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10791,7 +10792,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 985
     },
-    "priceCents": 9500,
+    "priceCents": 1240000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10813,7 +10814,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 1168
     },
-    "priceCents": 12300,
+    "priceCents": 1600000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10835,7 +10836,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 8
     },
-    "priceCents": 9100,
+    "priceCents": 1180000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10857,7 +10858,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 114
     },
-    "priceCents": 13300,
+    "priceCents": 1730000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10879,7 +10880,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 383
     },
-    "priceCents": 14900,
+    "priceCents": 1940000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10901,7 +10902,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 734
     },
-    "priceCents": 6100,
+    "priceCents": 790000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10923,7 +10924,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 1052
     },
-    "priceCents": 9000,
+    "priceCents": 1170000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10945,7 +10946,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 517
     },
-    "priceCents": 11300,
+    "priceCents": 1470000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10967,7 +10968,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 738
     },
-    "priceCents": 9300,
+    "priceCents": 1210000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -10989,7 +10990,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 821
     },
-    "priceCents": 6300,
+    "priceCents": 820000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11011,7 +11012,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 713
     },
-    "priceCents": 3400,
+    "priceCents": 440000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11033,7 +11034,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 323
     },
-    "priceCents": 14000,
+    "priceCents": 1820000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11055,7 +11056,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 1050
     },
-    "priceCents": 6400,
+    "priceCents": 830000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11077,7 +11078,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 751
     },
-    "priceCents": 6100,
+    "priceCents": 790000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11099,7 +11100,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1034
     },
-    "priceCents": 9900,
+    "priceCents": 1290000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11121,7 +11122,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 540
     },
-    "priceCents": 2500,
+    "priceCents": 330000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11143,7 +11144,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 361
     },
-    "priceCents": 12000,
+    "priceCents": 1560000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11165,7 +11166,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 1074
     },
-    "priceCents": 10000,
+    "priceCents": 1300000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11187,7 +11188,7 @@ const catalogProducts = [
       "stars": 4.5,
       "count": 48
     },
-    "priceCents": 14500,
+    "priceCents": 1890000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11209,7 +11210,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1137
     },
-    "priceCents": 7800,
+    "priceCents": 1010000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11231,7 +11232,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 992
     },
-    "priceCents": 9000,
+    "priceCents": 1170000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11253,7 +11254,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 238
     },
-    "priceCents": 12000,
+    "priceCents": 1560000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11275,7 +11276,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 300
     },
-    "priceCents": 3000,
+    "priceCents": 390000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11297,7 +11298,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 296
     },
-    "priceCents": 13100,
+    "priceCents": 1700000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11319,7 +11320,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 176
     },
-    "priceCents": 5700,
+    "priceCents": 740000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11341,7 +11342,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 290
     },
-    "priceCents": 12000,
+    "priceCents": 1560000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11363,7 +11364,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 896
     },
-    "priceCents": 10500,
+    "priceCents": 1370000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11385,7 +11386,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1104
     },
-    "priceCents": 6300,
+    "priceCents": 820000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11407,7 +11408,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 151
     },
-    "priceCents": 7000,
+    "priceCents": 910000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11429,7 +11430,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 946
     },
-    "priceCents": 3300,
+    "priceCents": 430000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11451,7 +11452,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 183
     },
-    "priceCents": 10000,
+    "priceCents": 1300000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11473,7 +11474,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 571
     },
-    "priceCents": 4900,
+    "priceCents": 640000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11495,7 +11496,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 990
     },
-    "priceCents": 6000,
+    "priceCents": 780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11517,7 +11518,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 999
     },
-    "priceCents": 2400,
+    "priceCents": 310000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11539,7 +11540,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 939
     },
-    "priceCents": 10400,
+    "priceCents": 1350000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11561,7 +11562,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 353
     },
-    "priceCents": 9200,
+    "priceCents": 1200000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11583,7 +11584,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 825
     },
-    "priceCents": 10200,
+    "priceCents": 1330000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11605,7 +11606,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 438
     },
-    "priceCents": 4300,
+    "priceCents": 560000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11627,7 +11628,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 415
     },
-    "priceCents": 14300,
+    "priceCents": 1860000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11649,7 +11650,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 468
     },
-    "priceCents": 14400,
+    "priceCents": 1870000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11671,7 +11672,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 290
     },
-    "priceCents": 6700,
+    "priceCents": 870000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11693,7 +11694,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 709
     },
-    "priceCents": 8800,
+    "priceCents": 1140000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11715,7 +11716,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 801
     },
-    "priceCents": 13900,
+    "priceCents": 1810000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11737,7 +11738,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 732
     },
-    "priceCents": 14800,
+    "priceCents": 1920000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11759,7 +11760,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 86
     },
-    "priceCents": 4400,
+    "priceCents": 570000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11781,7 +11782,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 137
     },
-    "priceCents": 3400,
+    "priceCents": 440000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11803,7 +11804,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 474
     },
-    "priceCents": 3800,
+    "priceCents": 490000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11825,7 +11826,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 368
     },
-    "priceCents": 7400,
+    "priceCents": 960000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11847,7 +11848,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 575
     },
-    "priceCents": 13100,
+    "priceCents": 1700000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11869,7 +11870,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 616
     },
-    "priceCents": 9300,
+    "priceCents": 1210000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11891,7 +11892,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 231
     },
-    "priceCents": 2600,
+    "priceCents": 340000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11913,7 +11914,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 451
     },
-    "priceCents": 2600,
+    "priceCents": 340000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11935,7 +11936,7 @@ const catalogProducts = [
       "stars": 4.1,
       "count": 799
     },
-    "priceCents": 7300,
+    "priceCents": 950000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11957,7 +11958,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 538
     },
-    "priceCents": 2000,
+    "priceCents": 260000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -11979,7 +11980,7 @@ const catalogProducts = [
       "stars": 4.3,
       "count": 109
     },
-    "priceCents": 14600,
+    "priceCents": 1900000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12001,7 +12002,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 496
     },
-    "priceCents": 3600,
+    "priceCents": 470000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12023,7 +12024,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 1173
     },
-    "priceCents": 8100,
+    "priceCents": 1050000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12045,7 +12046,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 924
     },
-    "priceCents": 13600,
+    "priceCents": 1770000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12067,7 +12068,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 111
     },
-    "priceCents": 10500,
+    "priceCents": 1370000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12089,7 +12090,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 1108
     },
-    "priceCents": 6200,
+    "priceCents": 810000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12111,7 +12112,7 @@ const catalogProducts = [
       "stars": 4.7,
       "count": 1116
     },
-    "priceCents": 2100,
+    "priceCents": 270000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12133,7 +12134,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 723
     },
-    "priceCents": 14900,
+    "priceCents": 1940000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12155,7 +12156,7 @@ const catalogProducts = [
       "stars": 4.2,
       "count": 887
     },
-    "priceCents": 11000,
+    "priceCents": 1430000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12177,7 +12178,7 @@ const catalogProducts = [
       "stars": 4.6,
       "count": 671
     },
-    "priceCents": 14200,
+    "priceCents": 1850000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12199,7 +12200,7 @@ const catalogProducts = [
       "stars": 4.0,
       "count": 36
     },
-    "priceCents": 10800,
+    "priceCents": 1400000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12221,7 +12222,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 767
     },
-    "priceCents": 13700,
+    "priceCents": 1780000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12243,7 +12244,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 119
     },
-    "priceCents": 13200,
+    "priceCents": 1720000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12265,7 +12266,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 558
     },
-    "priceCents": 4600,
+    "priceCents": 600000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12287,7 +12288,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 888
     },
-    "priceCents": 11700,
+    "priceCents": 1520000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12309,7 +12310,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 1183
     },
-    "priceCents": 8200,
+    "priceCents": 1070000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12331,7 +12332,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 952
     },
-    "priceCents": 13600,
+    "priceCents": 1770000,
     "keywords": [
       "unbranded",
       "shoes",
@@ -12353,7 +12354,7 @@ const catalogProducts = [
       "stars": 5.0,
       "count": 312
     },
-    "priceCents": 13800,
+    "priceCents": 1790000,
     "keywords": [
       "vans",
       "shoes",
@@ -12374,7 +12375,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 825
     },
-    "priceCents": 8900,
+    "priceCents": 1160000,
     "keywords": [
       "vans",
       "shoes",
@@ -12395,7 +12396,7 @@ const catalogProducts = [
       "stars": 4.4,
       "count": 14
     },
-    "priceCents": 5200,
+    "priceCents": 680000,
     "keywords": [
       "victoria",
       "shoes",
@@ -12416,7 +12417,7 @@ const catalogProducts = [
       "stars": 4.8,
       "count": 547
     },
-    "priceCents": 16100,
+    "priceCents": 2090000,
     "keywords": [
       "victoria",
       "shoes",
@@ -12437,7 +12438,7 @@ const catalogProducts = [
       "stars": 4.9,
       "count": 757
     },
-    "priceCents": 12100,
+    "priceCents": 1570000,
     "keywords": [
       "victoria",
       "shoes",
@@ -12458,7 +12459,7 @@ const catalogProducts = [
       "stars": 3.8,
       "count": 183
     },
-    "priceCents": 4600,
+    "priceCents": 600000,
     "keywords": [
       "victoria",
       "shoes",

@@ -57,10 +57,9 @@ function escapeHtml(value) {
 }
 
 function formatPrice(priceCents) {
-    return new Intl.NumberFormat(undefined, {
-        style: "currency",
-        currency: "USD",
-    }).format(priceCents / 100);
+    return `Approx. KSh ${new Intl.NumberFormat("en-KE", {
+        maximumFractionDigits: 0,
+    }).format(priceCents / 100)}`;
 }
 
 function readStoredArray(key) {
@@ -218,6 +217,16 @@ function initializeProduct() {
     document.querySelector("#detailPrice").textContent = formatPrice(
         product.priceCents,
     );
+    const purchaseButton = document.querySelector("#initiatePurchase");
+    const purchaseContact = document.querySelector(
+        ".more-info [data-whatsapp-number]",
+    ).dataset.whatsappNumber;
+    const purchaseMessage =
+        `Hi Shoebaru, I'd like to initiate a purchase for ${product.name} ` +
+        `(${formatPrice(product.priceCents)}). Please confirm availability, ` +
+        "size, delivery, and payment options.";
+    purchaseButton.href =
+        `https://wa.me/${purchaseContact}?text=${encodeURIComponent(purchaseMessage)}`;
     document.querySelector("#detailDescription").textContent =
         `${product.name} is a ${product.type.toLowerCase()} style from ${getProductBrand(product)}. Explore the details and share your take with other shoe lovers.`;
 

@@ -129,6 +129,35 @@ function normalizeSearchText(text) {
     return text.toLocaleLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
+const searchTypeAliases = {
+    open: ["Casual sandals"],
+    toe: ["Casual sandals"],
+    sandal: ["Casual sandals"],
+    sandals: ["Casual sandals"],
+    slides: ["Casual sandals"],
+    casual: ["Casual sneakers", "Casual sandals"],
+    everyday: ["Casual sneakers", "Casual sandals"],
+    sneaker: ["Casual sneakers"],
+    sneakers: ["Casual sneakers"],
+    sport: ["Running shoes", "Basketball shoes", "Gym shoes", "Hiking boots"],
+    sports: ["Running shoes", "Basketball shoes", "Gym shoes", "Hiking boots"],
+    athletic: ["Running shoes", "Basketball shoes", "Gym shoes", "Hiking boots"],
+    running: ["Running shoes"],
+    run: ["Running shoes"],
+    jogging: ["Running shoes"],
+    basketball: ["Basketball shoes"],
+    gym: ["Gym shoes"],
+    training: ["Gym shoes"],
+    workout: ["Gym shoes"],
+    hiking: ["Hiking boots"],
+    trail: ["Hiking boots"],
+    boots: ["Hiking boots"],
+    official: ["Loafers", "Dress shoes"],
+    formal: ["Loafers", "Dress shoes"],
+    office: ["Loafers", "Dress shoes"],
+    dress: ["Dress shoes"],
+};
+
 function matchesSearch(product, searchTerm) {
     const searchableTerms = [
         product.name,
@@ -140,7 +169,8 @@ function matchesSearch(product, searchTerm) {
         .filter(Boolean);
 
     return searchWords.every((word) =>
-        searchableTerms.some((term) => term.includes(word)),
+        searchableTerms.some((term) => term.includes(word)) ||
+        searchTypeAliases[word]?.includes(product.type),
     );
 }
 
